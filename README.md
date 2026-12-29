@@ -1,6 +1,6 @@
 # FreeGrant · 中国创业者政策红利保姆级攻略
 
-**AI 酋长 Andy · 2026 年 11 月 27 日 · v0.1**  
+**AI酋长Andy · 2026 年 11 月 27 日 · v0.1**  
 [在线筛选器](https://aipmandy.github.io/FreeGrant/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
 
 > 让符合资格的人少漏领一笔钱。现金优先，实际到账为准。
@@ -696,4 +696,4 @@ P0 是优先检查或采取行动，不等于符合资格。P1 需预审、准�
 
 ---
 
-**AI 酋长 Andy · 星觉科技** — [在线筛选器](https://aipmandy.github.io/FreeGrant/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
+**AI酋长Andy · 星觉科技** — [在线筛选器](https://aipmandy.github.io/FreeGrant/) · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)

@@ -1,13 +1,22 @@
 # FreeGrant · 中国创业者政策红利保姆级攻略
 
+## Reproduce one task / 复核一个示例
+
+[English](https://aipmandy.github.io/FreeGrant/en/) · [中文](https://aipmandy.github.io/FreeGrant/) · [agent.json](https://aipmandy.github.io/FreeGrant/agent.json)
+
+- [Would a ¥1,000 grant cover my costs?](https://aipmandy.github.io/FreeGrant/en/#netcalc) Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment. Enter the three amounts and set the other three fields to 0. Add cash, tax savings and cost savings, then subtract expenses, time and other costs.
+- [假设领到 1,000 元，就能覆盖申报成本吗？](https://aipmandy.github.io/FreeGrant/#netcalc) 假设到账 1,000 元，另节约 100 元，新增投入 1,450 元，其他项为零，净收益为 −350 元。还差 350 元才能保本。这是测算，未核实获批或到账。 在净收益测算中分别输入到账、节约和投入，其他三项填 0。净收益等于到账加节税及节约，再减投入、时间成本和其他费用。
+- [Policy data and source links (Chinese)](https://aipmandy.github.io/FreeGrant/data/policies.json) · Policy records are dated 2026-11-27. Recheck current official rules in Chinese and recalculate using receipts.
+- Read-only example. No login or remote API required. Read the static example without JavaScript, or use a fresh browser for the interactive steps. The tool may remember settings locally.
+
 > FreeGrant：中国创业者政策红利保姆级攻略与离线政策筛选器，覆盖全国/上海/北京补贴、退税、赛事与申报模板，附官方原文核验｜China founder grants & policy benefits playbook
 
 - 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
 - 开源仓库：https://github.com/AIPMAndy/FreeGrant
 - 在线地址：https://aipmandy.github.io/FreeGrant/
-- 许可：CC BY 4.0
-- 语言：中文（zh-CN）
-- 最近更新：2026-11-27
+- 许可：正文 CC BY 4.0，代码 MIT。第三方原文另按来源规定。
+- 语言：中文、英文
+- 原始资料日期：2026-11-27
 
 ## 这是什么
 
@@ -37,10 +46,10 @@ AI 酋长 Andy · 2026 年 11 月 27 日 · v0.1
 ## 关键事实
 
 - 名称：FreeGrant · 中国创业者政策红利保姆级攻略
-- 类型：中文开源项目
-- 许可：CC BY 4.0
-- 语言：中文
-- 最近更新：2026-11-27
+- 类型：开源网页工具
+- 许可：正文 CC BY 4.0，代码 MIT。第三方原文另按来源规定。
+- 语言：中文、英文
+- 原始资料日期：2026-11-27
 - 仓库：https://github.com/AIPMAndy/FreeGrant
 
 ## 相关链接

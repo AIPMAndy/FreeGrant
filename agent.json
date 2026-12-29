@@ -1,0 +1,61 @@
+{
+  "product": "FreeGrant",
+  "format": "Read-only task example. This file is static JSON. No upload or API endpoint.",
+  "pages": {
+    "zh": "https://aipmandy.github.io/FreeGrant/",
+    "en": "https://aipmandy.github.io/FreeGrant/en/"
+  },
+  "task": {
+    "zh": "https://aipmandy.github.io/FreeGrant/#netcalc",
+    "en": "https://aipmandy.github.io/FreeGrant/en/#netcalc"
+  },
+  "loginRequired": false,
+  "execution": {
+    "mode": "Read the public source and reproduce the example locally. For the interactive path use JavaScript in a fresh browser profile.",
+    "action": "calculate",
+    "checkSelector": "#net",
+    "boundary": "Do not save, submit, import, contact anyone or use private data. The UI may remember preferences or inputs on this device."
+  },
+  "inputs": {
+    "money": 1000,
+    "tax": 0,
+    "save": 100,
+    "cost": 1450,
+    "time": 0,
+    "other": 0
+  },
+  "expected": {
+    "currency": "CNY",
+    "net": -350,
+    "shortfall": 350,
+    "approved": null,
+    "received": null
+  },
+  "sources": [
+    "https://aipmandy.github.io/FreeGrant/data/policies.json",
+    "https://aipmandy.github.io/FreeGrant/#F01"
+  ],
+  "instructions": {
+    "zh": {
+      "question": "假设领到 1,000 元，就能覆盖申报成本吗？",
+      "answer": "假设到账 1,000 元，另节约 100 元，新增投入 1,450 元，其他项为零，净收益为 −350 元。还差 350 元才能保本。这是测算，未核实获批或到账。",
+      "steps": "在净收益测算中分别输入到账、节约和投入，其他三项填 0。净收益等于到账加节税及节约，再减投入、时间成本和其他费用。",
+      "error": "金额留空、为负或超出范围。",
+      "recovery": "用 0 表示没有该项，其他金额填有限的非负数。",
+      "next": "政策卡片为截至 2026-11-27 的资料。申报前重新查主管部门原文，到账后用凭证复算。",
+      "sourceLabel": "政策资料和官方出处",
+      "actionLabel": "试算净收益"
+    },
+    "en": {
+      "question": "Would a ¥1,000 grant cover my costs?",
+      "answer": "Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment.",
+      "steps": "Enter the three amounts and set the other three fields to 0. Add cash, tax savings and cost savings, then subtract expenses, time and other costs.",
+      "error": "A value is blank, negative or out of range.",
+      "recovery": "Enter 0 for unused amounts and finite nonnegative numbers for the rest.",
+      "next": "Policy records are dated 2026-11-27. Recheck current official rules in Chinese and recalculate using receipts.",
+      "sourceLabel": "Policy data and source links (Chinese)",
+      "actionLabel": "Estimate net benefit"
+    }
+  },
+  "guide": "https://aipmandy.github.io/FreeGrant/llms.txt"
+}

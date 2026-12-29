@@ -7,6 +7,14 @@
 
 本项目是免费开源政策指南，不是政府网站或代理申报机构。首版覆盖全国通用政策、上海（重点徐汇/临港、注册区经办）及北京（重点昌平）。政策条款和历史批次依据公开来源整理；不代表个人已获批，不保证资金、名额或当期窗口。政策和办事规则会变，正式提交前以主管部门最新书面答复为准。公开版不包含个人身份证、家庭真实档案、客户合同或财务明细。
 
+## 可复核示例 · Reproducible example
+
+[English](https://aipmandy.github.io/FreeGrant/en/) · [中文](https://aipmandy.github.io/FreeGrant/) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
+
+假设领到 1,000 元，就能覆盖申报成本吗？ 假设到账 1,000 元，另节约 100 元，新增投入 1,450 元，其他项为零，净收益为 −350 元。还差 350 元才能保本。这是测算，未核实获批或到账。
+
+Would a ¥1,000 grant cover my costs? Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment. [Try the example](https://aipmandy.github.io/FreeGrant/en/#netcalc).
+
 <!-- andy-geo:start -->
 ## 一句话简介
 

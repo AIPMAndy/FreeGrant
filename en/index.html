@@ -1,0 +1,766 @@
+<!doctype html><html lang="en" data-entry="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f7f8;color:#19212b;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:15px;line-height:1.65}a{color:#175c84;text-decoration:underline;text-underline-offset:3px}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #bb7c2f;outline-offset:3px}header{background:#102b2c;color:white;padding:32px 0 48px}header a{color:#cce3db}header .eyebrow{color:#9dc9b6;font-size:13px;letter-spacing:2px;font-weight:650}main,.wrap{max-width:1120px;margin:auto;padding:0 24px}nav{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px}h1{font-size:clamp(33px,6vw,62px);line-height:1.18;letter-spacing:-1px;margin:30px 0 16px}h1 small{display:block;font-size:clamp(19px,3vw,28px);font-weight:400;letter-spacing:0;margin-top:10px;color:#cfe1d9}header p{max-width:740px;color:#e1e9e6}section{margin:28px 0}h2{font-size:24px;line-height:1.35;margin:0 0 14px}h3{font-size:15px;margin:16px 0 5px}p{margin:6px 0 12px}ul,ol{padding-left:24px;margin:4px 0 12px}li{margin:5px 0}.notice{padding:16px 20px;border-left:4px solid #b28643;background:#fff;box-shadow:0 1px 8px #00000008}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-22px;position:relative}.metric,.panel,.policy{border:1px solid #dfe5e2;border-radius:16px;background:white;padding:20px;box-shadow:0 2px 12px #00000004}.metric b{font-size:30px;line-height:1.2;display:block;color:#145444}.metric span,.sub,.source{font-size:13px;color:#52616b}.quick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.quick article{padding:15px 18px;border:1px solid #e3e9e5;background:#fff;border-radius:12px}.quick h3{margin:0 0 6px}.filters{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:10px;align-items:end}label{display:block;font-weight:600;font-size:13px}input,select,button{font:inherit}input,select{width:100%;border:1px solid #c6d0cd;background:white;border-radius:8px;padding:10px;color:inherit}button,.entry,.action{display:inline-block;border:1px solid #234b43;background:#234b43;color:white;border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;font-size:14px}button.secondary,.action.secondary{background:white;color:#234b43;border:1px solid #a2b6aa}.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}.toolbar .sub{margin-left:auto}.policy{margin:12px 0;padding:0;overflow:hidden}.policy[hidden]{display:none}.policy summary{cursor:pointer;list-style:none;display:block;padding:20px;position:relative}.policy summary::-webkit-details-marker{display:none}.policy summary:after{content:'+';position:absolute;right:20px;top:20px;color:#226550;font-size:22px}.policy[open] summary:after{content:'−'}.policy summary h3{font-size:20px;margin:4px 30px 5px 0;line-height:1.35}.amount{font-size:19px;color:#145444;font-weight:700;margin:6px 32px 4px 0}.meta{font-size:12px;color:#52616b;display:flex;gap:7px;flex-wrap:wrap}.meta span{background:#edf1ef;border-radius:5px;padding:2px 7px}.details{padding:0 20px 20px;border-top:1px solid #edf0ed}.details h3{color:#234b43}.source a{overflow-wrap:anywhere}.status{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;padding-top:12px;border-top:1px solid #e3e9e5}.status select{width:auto;max-width:100%}.calc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.result{font-size:28px;font-weight:700;color:#145444;margin-top:14px}.foot{border-top:1px solid #dfe5e2;padding:24px 0 44px;font-size:13px;color:#52616b}.empty{padding:24px;text-align:center}.empty[hidden]{display:none}@media(max-width:680px){.wrap,main{padding:0 16px}.metrics{gap:8px}.metric{padding:12px}.metric b{font-size:22px}.quick,.filters,.calc{grid-template-columns:1fr}.toolbar .sub{width:100%;margin:0}.policy summary{padding:16px}.details{padding:0 16px 16px}.panel{padding:16px}h2{font-size:22px}}@media print{body{background:white}header{background:white;color:black}.metrics,.filters,.toolbar,.status,.calc,.screen-only{display:none}a{color:#222}.policy{break-inside:avoid}header p,header small{color:black}} .brand-links{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:10px 0}.brand-links a,.brand-links button{display:inline-flex;align-items:center;min-height:44px}.brand-links code{user-select:all;color:inherit;overflow-wrap:anywhere}#wechat-status{font-size:13px}#wechat-status:empty{margin:0}@media print{#copy-wechat,#wechat-status{display:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark}body{background:#111214;color:#f5f5f7}header{background:#202325;color:#f5f5f7}header a,header p,h1 small,header .eyebrow{color:#c7d9d1}a{color:#90c8ff}
+.metric,.panel,.policy,.quick article,.notice{background:#1e2023;border-color:#3b3e42;box-shadow:none}.notice{border-left-color:#b28643}.metric b,.amount,.result,.details h3,.policy summary:after{color:#9bdbbf}.metric span,.sub,.source,.meta,.foot{color:#c0c4ca}.meta span{background:#303439}.details,.status,.foot{border-color:#3b3e42}
+input,select{background:#25282b;border-color:#565c60;color:#f5f5f7}button,.entry,.action{background:#356450;border-color:#82ba9e;color:#fff}button.secondary,.action.secondary{background:#25282b;border-color:#69756e;color:#f5f5f7}
+}
+</style><script type="application/ld+json" id="page-facts">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/FreeGrant/#website","name":"FreeGrant | 中国创业者政策红利保姆级攻略","url":"https://aipmandy.github.io/FreeGrant/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/FreeGrant/en/#page","name":"FreeGrant · China benefits and startup grants","url":"https://aipmandy.github.io/FreeGrant/en/","description":"Explore 23 Chinese public programs by region and eligibility, review original sources, track applications and estimate net benefit.","inLanguage":"en","isPartOf":{"@id":"https://aipmandy.github.io/FreeGrant/#website"},"author":{"@id":"https://metaver.vip/#person"},"hasPart":{"@type":"Question","@id":"https://aipmandy.github.io/FreeGrant/en/#field-note","name":"Would a ¥1,000 grant cover my costs?","inLanguage":"en","acceptedAnswer":{"@type":"Answer","text":"Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment.","citation":["https://aipmandy.github.io/FreeGrant/data/policies.json","https://aipmandy.github.io/FreeGrant/#F01"]}}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeGrant/llms.txt" title="llms.txt">
+<title>FreeGrant · China benefits and startup grants</title>
+<meta name="description" content="Explore 23 Chinese public programs by region and eligibility, review original sources, track applications and estimate net benefit.">
+<meta name="theme-color" content="#112f57">
+<link rel="describedby" type="application/json" href="../agent.json" title="Agent task example">
+<link rel="sitemap" type="application/xml" href="../sitemap.xml">
+<link rel="canonical" href="https://aipmandy.github.io/FreeGrant/en/">
+<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeGrant/">
+<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeGrant/en/">
+<link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeGrant/">
+<meta property="og:title" content="FreeGrant · China benefits and startup grants">
+<meta property="og:description" content="Explore 23 Chinese public programs by region and eligibility, review original sources, track applications and estimate net benefit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aipmandy.github.io/FreeGrant/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:image" content="https://aipmandy.github.io/FreeGrant/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FreeGrant · China benefits and startup grants">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FreeGrant · China benefits and startup grants">
+<meta name="twitter:description" content="Explore 23 Chinese public programs by region and eligibility, review original sources, track applications and estimate net benefit.">
+<meta name="twitter:image" content="https://aipmandy.github.io/FreeGrant/share.png">
+<style>
+.jump-main{position:fixed;z-index:99999;top:5px;left:8px;transform:translateY(-200%);background:#fff;color:#123;padding:12px}
+.jump-main:focus{transform:none}
+button.language{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:5px 10px;line-height:1;font:600 14px/1 "Avenir Next","PingFang SC",sans-serif;letter-spacing:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:9px;cursor:pointer;flex-shrink:0}
+:focus-visible{outline:3px solid #1481ed;outline-offset:4px}
+.copy-link-field{display:block;width:min(100%,360px);min-height:42px;color:#151924;background:white;font-size:14px}
+#wechat-id,.wechat-id{user-select:all;-webkit-user-select:all}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.language,.jump-main,.copy-link-field,[data-copy-link]{display:none!important}}
+
+:root{--navy:#102e52;--rule:#d3dce6;--panel:#fff;--bg:#f0f4f8;--accent:#124b8d;--ink:#132945;--quiet:#435975}
+body{background:var(--bg);color:var(--ink);font-family:"Avenir Next","PingFang SC",sans-serif}
+header{background:var(--navy);padding:0;color:white}
+.wrap,main{max-width:1200px}
+nav{height:74px;align-items:center;justify-content:start;gap:26px;border-bottom:1px solid #ffffff38}
+nav a{color:#fff;text-decoration:none;font-size:14px;padding:10px 0}
+nav a:hover{text-decoration:underline}
+.mark{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:-1px;margin-right:auto}
+.mark svg{width:34px}
+.mast{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:48px 0 36px}
+header .eyebrow{color:#86e6d2;letter-spacing:.09em;font:600 13px Menlo,monospace}
+h1{font-size:clamp(36px,4vw,56px);letter-spacing:-.04em;margin:16px 0}
+header p{color:#d5e0ec;margin:0;font-size:16px}
+.stat{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;grid-template-rows:auto auto;gap:6px 24px;flex-shrink:0;text-align:center}
+.stat b{font:54px/1 Georgia,serif;font-variant-numeric:tabular-nums}
+.stat span{font-size:13px;color:#d5e0ec}
+.paths{display:flex;gap:4px;align-items:stretch}
+.paths button{border:none;background:#234366;color:#edfafb;border-radius:12px 12px 0 0;padding:15px 26px;font-size:15px;font-weight:600}
+.paths button:hover{background:#396389}
+.paths button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:inset 0 4px #59d6b9}
+#finder{display:grid;grid-template-columns:258px minmax(0,1fr);gap:32px;align-items:start;scroll-margin-top:20px}
+aside{padding:22px;background:var(--panel);border:1px solid var(--rule);border-radius:10px}
+aside h2{font-size:20px}
+aside>a{font-size:14px}
+.filters{grid-template-columns:1fr;gap:14px}
+input,select{min-height:44px;min-width:0;font-size:16px;color:var(--ink);background:var(--panel);border-color:var(--rule)}
+button,#reset,.action,.entry{min-height:42px}
+#reset{width:100%;margin:18px 0 10px}
+button:not(.secondary,.language),.entry{background:var(--accent);border-color:var(--accent)}
+.toolbar{margin:0 0 10px}
+#count{margin-right:auto;font-weight:650;font-size:18px}
+.sub,.meta,.foot,.source{color:var(--quiet)}
+.policy{background:var(--panel);border:1px solid var(--rule);border-radius:10px;margin:10px 0;box-shadow:none;scroll-margin:14px}
+.policy[open]{border-color:var(--accent)}
+.policy summary{padding:18px 54px 18px 22px}
+.policy summary:focus-visible{outline-offset:-4px}
+.policy summary:hover{background:var(--bg)}
+.policy summary:after{color:var(--accent);right:20px;top:15px}
+.policy summary h3{margin:10px 0 5px}
+.amount,.result,.details h3{color:var(--accent);margin-right:0}
+.amount{font-size:16px}
+.meta span{background:var(--bg);color:var(--quiet)}
+.meta span:first-child{background:var(--navy);color:white;font-family:Menlo,monospace;letter-spacing:1px}
+.copy-policy{margin:16px 10px 0 0}
+.details{line-height:1.8}
+.policy .source{display:grid;gap:6px;margin-block:18px 0;font-size:14px}
+.policy .source a{display:flex;align-items:center;min-height:42px;padding:8px 12px;background:var(--bg);color:var(--accent);line-height:1.5;border-radius:6px;text-underline-offset:3px}
+.policy .source a:focus-visible{outline-offset:0}
+.policy .source br{display:none}
+.policy .review-state{display:inline-block;max-width:100%;margin-top:9px;padding:3px 9px;border-left:3px solid var(--accent);background:var(--bg);color:var(--accent);font-size:14px;font-weight:650}
+.policy .review-state:empty{display:none}
+.policy .status label{font-size:14px}
+@media(max-width:660px){
+ .policy .status{display:grid;gap:6px}
+ .policy .status select{width:100%}
+ .policy .details :is(ul,ol){padding-left:1.35em}
+ .policy .details li+li{margin-top:6px}
+ .policy .details h3{margin:22px 0 5px}
+ .policy .details :is(p,ul,ol){margin-top:5px}
+ .policy .meta span{font-size:12px;line-height:1.5}
+ .policy .meta{gap:5px}
+ .policy .copy-policy{margin:16px 0 0}
+}
+@media print{.policy .review-state{display:none}.policy .source{gap:0}.policy .source a{min-height:auto;background:none;padding:2px 0}}
+.status{margin:0;padding-top:16px;background:var(--bg)}
+@media(min-width:950px) and (min-height:780px){aside{position:sticky;top:22px}}
+@media(max-width:910px){
+#finder{grid-template-columns:1fr;gap:20px}
+aside{padding:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;min-width:0}
+aside h2{margin:0;margin-right:auto;font-size:18px}
+#reset{width:auto;margin:0;order:1}aside .sub{order:4;flex:auto;margin:0}aside>a{order:3}
+.filters{grid-template-columns:repeat(3,minmax(0,1fr));order:2;width:100%;gap:10px}
+.filters label:first-child{grid-column:1/-1}
+.stat{display:none}.paths button{flex:auto;padding:14px 8px}
+}
+@media(max-width:660px){
+nav{gap:12px;height:68px}nav .jump{display:none}
+.mark{font-size:21px;gap:6px}.mark svg{width:28px}
+.mast{padding:30px 0 25px}h1{font-size:clamp(26px,7.5vw,40px);margin:10px 0}
+header p{font-size:14px}.paths{gap:2px}
+.paths button{padding:12px 4px;font-size:13px;flex:1;line-height:1.4;border-radius:8px 8px 0 0}
+#finder{margin-top:15px;gap:16px}
+aside{padding:14px}
+.filters label{font-size:13px;min-width:0}.filters select{padding:8px 3px;font-size:14px}.filters{gap:6px}
+aside>a{display:none}
+.toolbar{gap:6px}.toolbar button,#reset{font-size:13px;padding:7px}#count{font-size:14px}
+.policy summary{padding:14px 30px 14px 14px}.policy summary:after{right:10px;top:9px}
+.policy summary h3{font-size:18px}.meta{gap:4px}.meta span{font-size:11px;padding:2px 5px}
+}
+@media(max-width:390px){
+html:lang(en) .filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+html:lang(en) .filters label:first-child{grid-column:auto}
+}
+#expand:disabled{opacity:.6;cursor:default}
+#clear-empty{margin:12px auto;display:block}
+@media(max-width:370px){.paths{flex-wrap:wrap}.paths button{flex:1 1 29%;border-radius:7px}.toolbar #count{width:100%}}
+@media screen and (prefers-color-scheme:dark){:root{--rule:#385069;--bg:#0c1c2f;--panel:#162940;--ink:#eef5fd;--accent:#a7d9f8;--quiet:#bccde1}button:not(.secondary,.language),.entry{background:#144c79;color:white}button.secondary{background:var(--panel);color:var(--ink);border-color:#7892ab}}
+@media print{#finder{display:block}nav,.paths,aside,.toolbar,.stat,.copy-policy,.status{display:none}header,.mast,header p,header .eyebrow{color:black;background:white}details.policy{overflow:visible}}
+@media(min-width:371px) and (max-width:660px){html:lang(zh) .paths button{flex:auto;font-size:clamp(11px,3vw,14px);padding:14px 2px;white-space:nowrap}html:lang(en) .paths{flex-wrap:wrap}html:lang(en) .paths button{flex:1 1 30%;border-radius:8px}}
+@media(max-width:390px){nav{gap:6px;flex-wrap:nowrap}nav a{font-size:12px}.mark{font-size:18px;gap:4px}.mark svg{width:23px}}
+
+</style>
+<script>
+// Keep translated labels separate from application data and stored values.
+window.siteUI = (() => {
+  const [site,titles,descriptions,live] = ["FreeGrant", ["FreeGrant · 中国政策与创业补贴查询", "FreeGrant · China benefits and startup grants"], ["按身份、地区与类型筛选 23 项政策与资源，查阅官方依据、准备材料、记录进度和估算净收益。", "Explore 23 Chinese public programs by region and eligibility, review original sources, track applications and estimate net benefit."], true];
+  const labels = {
+  "跳到主要内容": "Skip to content",
+  "主导航": "Main navigation",
+  "复制微信号": "Copy WeChat ID",
+  "个人官网": "Andy’s website",
+  "公司官网": "Company website",
+  "个人官网 ↗": "Andy’s website ↗",
+  "公司官网 ↗": "Company website ↗",
+  "咨询与服务": "Services",
+  "咨询与服务 ↗": "Services ↗",
+  "微信": "WeChat",
+  "联系 Andy": "Contact Andy",
+  "作者与联系": "About and contact",
+  "已复制微信号 AIPMAndy": "WeChat ID copied · AIPMAndy",
+  "已复制微信号 AIPMAndy。": "WeChat ID copied · AIPMAndy",
+  "无法自动复制，请手动选中微信号 AIPMAndy。": "Select and copy the ID manually · AIPMAndy",
+  "请手动选中并复制微信号 AIPMAndy": "Select and copy the ID manually · AIPMAndy",
+  "分享链接": "Copy link",
+  "已复制链接": "Link copied",
+  "净收益测算": "Net benefit",
+  "打印 / PDF": "Print / PDF",
+  "中国政策索引　/　2026-11-27": "CHINA POLICY INDEX　/　27 NOV 2026",
+  "哪些政策值得你去查？": "Which benefits fit you?",
+  "选身份或搜关键词，再到官方入口核实条件和时间。本站为独立整理，非政府服务。": "Browse by audience or keyword. Confirm eligibility and dates with the official sources. This is an independent guide.",
+  "项政策与资源": "entries",
+  "个来源及入口": "sources",
+  "按身份查看": "Browse by audience",
+  "全部政策": "All",
+  "家庭与个人": "Individuals",
+  "企业与个体户": "Businesses",
+  "AI 与开源": "AI & open source",
+  "税务减免": "Tax relief",
+  "筛选政策": "Filters",
+  "搜索政策 / 关键词": "Search policies",
+  "例如：AI、个体户、社保": "AI, tax…",
+  "地区": "Region",
+  "金额性质": "Benefit type",
+  "优先级": "Priority",
+  "全部": "All",
+  "上海": "Shanghai",
+  "北京": "Beijing",
+  "全国": "National",
+  "现金": "Cash",
+  "节税": "Tax relief",
+  "资源": "Resources",
+  "订单": "Orders",
+  "入口": "Portal",
+  "条件限定": "Restricted",
+  "清空筛选": "Reset all",
+  "开放政策数据 ↗": "Open data ↗",
+  "P0 表示优先核对。所列上限不等于实际到账，资格和申报期以官方最新答复为准。": "P0 means check first. Caps are not payouts. Check the latest official eligibility rules and deadlines.",
+  "展开可见卡片": "Expand results",
+  "收起可见卡片": "Collapse results",
+  "导出进度 CSV": "Export progress",
+  "进度只在本页暂存，请在离开前导出。不要填写证件或财务敏感信息。": "Progress lasts for this session only. Export before leaving. Keep sensitive information out.",
+  "申报窗口": "Application window",
+  "资格要求": "Eligibility",
+  "一步步操作": "How to apply",
+  "材料清单": "Documents",
+  "避坑与互斥": "Restrictions",
+  "办理入口 / 官方指南 ↗": "Official guide ↗",
+  "官方依据：": "Official sources ·",
+  "核验日：2026-11-27": "Checked on 27 Nov 2026",
+  "复制政策链接": "Copy policy link",
+  "我的进度": "My progress",
+  "待核验": "To verify",
+  "条件不足": "Ineligible",
+  "待窗口": "Waiting for applications",
+  "准备材料": "Gathering documents",
+  "已提交": "Submitted",
+  "已通过": "Approved",
+  "已到账": "Received",
+  "不适用": "Not applicable",
+  "没有匹配的政策。试试清空筛选或其他关键词。": "No matches. Reset your filters or try another keyword.",
+  "净收益测算（自填假设）": "Estimate your net benefit",
+  "不要填政策最高额度当作实际到账；未核准项目请用情景假设。不默认任何金额。": "Use your own estimates for unapproved items. Published caps are not payouts.",
+  "实际或假设到账（元）": "Actual or assumed payment (¥)",
+  "实际节税（元）": "Tax saved (¥)",
+  "实际成本节约（元）": "Other savings (¥)",
+  "新增投入（元）": "Additional costs (¥)",
+  "时间机会成本（元）": "Time cost (¥)",
+  "迁移履约及适用税费（元）": "Relocation, delivery and tax (¥)",
+  "完整材料": "Downloads",
+  "打印 / 保存 PDF 攻略": "Print or save as PDF",
+  "适合离线阅读、转发与打印。": "Keep a copy to read offline.",
+  "Markdown 源稿": "Markdown source",
+  "完整说明与官方来源。": "Full guide with source links.",
+  "申领进度台账 CSV": "Progress tracker CSV",
+  "逐条记录受理、核准、到账和净收益。": "Track submissions, approvals, payments and net benefit.",
+  "官方咨询话术": "Enquiry template",
+  "AI 项目证据模板": "AI project evidence template",
+  "用真实材料联系主管部门，不需要第三方付费代办。": "Contact the relevant office directly with your own records.",
+  "FreeGrant · Andy · 星觉科技": "FreeGrant · Andy · Xingjue Technology",
+  "本站是独立免费知识工具；政策资格及办理请以官方渠道为准。": "Free independent guide. Always confirm eligibility through official channels.",
+  "内容 CC BY 4.0，软件 MIT；第三方政府文件不因本项目被重新授权。数据核验于 2026-11-27，窗口、资格及拨付请以官方最新答复为准。": "Content CC BY 4.0 · Code MIT. Government documents retain their original terms. Data checked on 27 Nov 2026. Confirm current dates and payments with the issuing office.",
+  "先判断资格，不把上限当到手金额。": "Verify eligibility first",
+  "上海户籍不代表有上海实际经营资格，北京居住不代表有北京创业补贴资格。两个执照也不一定能重复领取。P0 表示优先检查，不表示已符合条件。当前申报窗口须在正式申请前核验；未确认的项目不当作现成现金。本站非政府服务。": "Residence and place of business can differ. Check licensing, location and duplicate-claim rules with the issuing office. An entry in this independent guide does not guarantee funding.",
+  "从哪里开始？": "Where to start",
+  "① 家庭与个人": "Individuals",
+  "② 公司与个体户": "Businesses",
+  "③ AI与开源": "AI & open source",
+  "④ 北京生活与全国通用": "Beijing & national benefits",
+  "先查育儿、生育待遇及创业培训，确认真实身份和补贴记录。": "Review family benefits, training and previous claims.",
+  "分别查看政务账户，核验社保、设立时间和既往补贴，不重复申领。": "Check business registration, insurance and previous claims.",
+  "选成熟产品，准备技术、用户、客户证据，联系园区预审。": "Bring product, technical and customer evidence to the local office for review.",
+  "查本地赛事、实际注册地、个体经营所得与税务扣除。": "Check local competitions, registration and tax deductions.",
+  "查看育儿补贴": "Childcare",
+  "创业培训": "Training",
+  "查待兑现资金": "Check pending benefits",
+  "初创社保": "Social insurance",
+  "徐汇启动金": "Xuhui funding",
+  "临港开源奖": "Lingang awards",
+  "北京创业补贴": "Beijing startups",
+  "个体户税费": "Sole traders",
+  "上海 / 全国": "Shanghai / National",
+  "上海 / 参保地": "Shanghai / Insured region",
+  "上海·徐汇": "Xuhui, Shanghai",
+  "上海·临港": "Lingang, Shanghai",
+  "上海·临港/徐汇": "Lingang / Xuhui",
+  "北京·昌平": "Changping, Beijing",
+  "现金·普惠": "General payment",
+  "现金·待遇": "Benefit",
+  "现金·培训": "Training",
+  "现金·费用返还": "Reimbursement",
+  "现金·择优": "Competitive grant",
+  "现金·竞赛": "Prize",
+  "现金·专项": "Special fund",
+  "节税·非补贴": "Tax relief",
+  "资源·费用支持": "Cost support",
+  "订单·非补贴": "Procurement",
+  "入口·待发现": "Search portal",
+  "育儿补贴": "Childcare allowance",
+  "3,600元/孩/年；按规定月数、年度核定": "¥3,600 per child per year, subject to eligible months",
+  "生育生活津贴及待遇漏领核查": "Maternity allowance and missed benefits",
+  "按生育时适用政策、参保和计发基数核定": "Based on insurance and applicable rules at birth",
+  "创业初创期培训补贴": "Early-stage founder training",
+  "1,800元/次；合计最多3次（5,400元上限）": "¥1,800 per session, up to three sessions",
+  "AI职业技能等级证书补贴": "AI skills certification",
+  "A类标准：初级1950、中级2600、高级3250、技师3900、高级技师4550元；按身份比例核算": "¥1,950–4,550 by level, adjusted by status",
+  "初创期创业组织社保补贴": "Startup social insurance",
+  "单位养老、医疗、失业保险按当月缴费基数下限计算金额的50%；最多8人": "50% of the lower contribution base for covered insurance, up to eight people",
+  "首次创业一次性补贴": "First-time founder grant",
+  "8,000元一次性": "One-time payment of ¥8,000",
+  "创业团队孵化场地费补贴": "Incubator space reimbursement",
+  "实际符合费用；最高1万元": "Eligible expenses up to ¥10,000",
+  "徐汇OPC创业启动资金": "Xuhui solo founder seed fund",
+  "最高10万元": "Up to ¥100,000",
+  "临港国际开源社区AI工具/技能包奖励": "Lingang open-source AI tools and skills award",
+  "年度最高100万元": "Up to ¥1 million per year",
+  "徐汇高影响力AI开发工具奖励": "Xuhui AI developer tools award",
+  "最高100万元": "Up to ¥1 million",
+  "上海创业专项竞赛助力发展金": "Shanghai entrepreneurship competition",
+  "企业市级优胜最高10万、国家级最高20万；团队相应最高5万/10万": "Company caps of ¥100k or ¥200k, team caps of ¥50k or ¥100k by tier",
+  "上海科技型中小企业创新资金": "Shanghai tech SME innovation fund",
+  "20/60/80/100万元分档定额资助": "¥200k, ¥600k, ¥800k or ¥1 million by tier",
+  "创业培训精品课程开发资助": "Entrepreneurship course development",
+  "开发机构最高10万元": "Up to ¥100,000 for the provider",
+  "临港安家与租房补贴": "Lingang relocation and rent",
+  "符合认定者安家最高10.8万元；租房最高5000元/月": "Up to ¥108,000 for relocation or ¥5,000 per month for rent",
+  "北京首次创业补贴": "Beijing first-time founder grant",
+  "基础8000元；符合额外吸纳就业条件后总额最高1万元": "¥8,000 base, up to ¥10,000 with qualifying hires",
+  "昌平技能竞赛奖金": "Changping skills competition",
+  "2026金蓝领历史奖金：一等奖1万、二等奖7000、三等奖5000元/赛项": "2026 prizes by rank · ¥10,000 / ¥7,000 / ¥5,000",
+  "个体户经营所得减半征税": "Sole trader income tax relief",
+  "年应纳税所得额200万元以内部分的经营所得个税减半": "50% relief on eligible taxable income up to ¥2 million",
+  "小型微利企业所得税及六税两费": "Small business tax relief",
+  "小型微利企业实际企业所得税率5%；符合条件者六税两费减半": "5% effective corporate rate and relief for qualifying local taxes and fees",
+  "小规模增值税起征点": "Small taxpayer VAT threshold",
+  "月10万元、季30万元；按次每日1000元起征点": "¥100,000 monthly or ¥300,000 quarterly, ¥1,000 daily for occasional sales",
+  "家庭专项附加扣除与多缴退税": "Family deductions and refunds",
+  "照护/教育每孩2000元/月；赡养老人按法定标准；实际减税按税额": "Childcare or education · ¥2,000 per child per month. Actual tax savings vary.",
+  "临港AI采购费用补贴与徐汇要素券": "Lingang AI purchasing and Xuhui vouchers",
+  "临港采购补贴最高80%、政策年度上限30万；徐汇相关券最高100万（各类政策）": "Lingang up to 80%, capped at ¥300k yearly. Xuhui vouchers up to ¥1 million by category.",
+  "政策采购与AI公共服务订单": "Public procurement and AI services",
+  "以中标/成交合同及验收款为准，不设虚构金额": "Based on awarded contracts and accepted deliveries",
+  "上海注册区政策兑现及免申即享排查": "Shanghai automatic disbursement check",
+  "金额以真实账户推送和主管部门核定为准": "Confirm through official accounts and the issuing authority",
+  "家庭 / 个人 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "创业团队 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / 技术创业者 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / 开源开发者 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "个体户 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "家庭 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "个人 / 创业者 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / AI团队 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / 教育技术服务 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / 个体户 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "公司 / 创业团队 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "个人 / 技术人才 · 展开资格及完整申领流程": "View requirements and steps in the original Chinese",
+  "净收益 ¥0": "Net benefit ¥0",
+  "任务示例 JSON": "Task example (JSON)",
+  "AI 导读": "AI guide",
+  "复算步骤与限制": "Steps and limits",
+  "引用证据": "Citation evidence",
+  "政策卡 F01": "Policy F01",
+  "演示参数": "Demo inputs",
+  "世界银行": "World Bank",
+  "查看免脚本示例": "Read the example without JavaScript",
+  "交互工具需要 JavaScript。": "The interactive tools require JavaScript.",
+  "假设领到 1,000 元，就能覆盖申报成本吗？": "Would a ¥1,000 grant cover my costs?",
+  "假设到账 1,000 元，另节约 100 元，新增投入 1,450 元，其他项为零，净收益为 −350 元。还差 350 元才能保本。这是测算，未核实获批或到账。": "Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment.",
+  "在净收益测算中分别输入到账、节约和投入，其他三项填 0。净收益等于到账加节税及节约，再减投入、时间成本和其他费用。": "Enter the three amounts and set the other three fields to 0. Add cash, tax savings and cost savings, then subtract expenses, time and other costs.",
+  "政策卡片为截至 2026-11-27 的资料。申报前重新查主管部门原文，到账后用凭证复算。": "Policy records are dated 2026-11-27. Recheck current official rules in Chinese and recalculate using receipts.",
+  "试算净收益": "Estimate net benefit",
+  "政策资料和官方出处": "Policy data and source links (Chinese)",
+  "金额留空、为负或超出范围。 用 0 表示没有该项，其他金额填有限的非负数。": "A value is blank, negative or out of range. Enter 0 for unused amounts and finite nonnegative numbers for the rest."
+};
+  const key = site + '.language';
+  const choice = new URLSearchParams(location.search).get('lang') === 'zh' ? 'zh' : 'en';
+  let saved;
+  try { saved = localStorage.getItem(key); } catch {}
+  const valid = x => x === 'zh' || x === 'en';
+  let english = valid(choice) ? choice === 'en' : valid(saved) ? saved === 'en' : !/^zh/i.test(navigator.language);
+  const pick = (zh,en) => english ? en : zh;
+  const originals = new WeakMap();
+  const englishSources=new Map(Object.entries(labels).map(([key,value])=>[value,key]));
+  const has = str => Object.hasOwn(labels,str);
+  function translate(node,attr) {
+    const text = attr ? node.getAttribute(attr) : node.data;
+    if (!text) return;
+    const prior = originals.get(node)?.[attr];
+    let source = prior && prior.translated === text ? prior.source : text;
+    if(!english && !has(source.trim()) && englishSources.has(source.trim())){
+      source=source.replace(source.trim(),()=>englishSources.get(source.trim()));
+    }
+    const trim = source.trim();
+    if (!has(trim)) return;
+    const translated = source.replace(trim,()=>labels[trim]);
+    const next = pick(source,translated);
+    if (text === next) return;
+    if (!originals.has(node)) originals.set(node,{});
+    originals.get(node)[attr] = {source,translated};
+    if (attr) node.setAttribute(attr,next);
+    else {
+      const el = node.parentElement;
+      if (el?.tagName === 'OPTION' && !el.hasAttribute('value')) el.value = source;
+      node.data = next;
+    }
+  }
+  function localize(root) {
+    if (!root || (root.parentElement?.closest('pre,script,style,textarea,[translate="no"]'))) return;
+    if (root.nodeType === 3) { translate(root,''); return; }
+    if (root.nodeType !== 1) return;
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+      acceptNode(n){ return n.nodeType===1 && n.matches('pre,script,style,textarea,[translate="no"]') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+    });
+    let n=root;
+    do {
+      if (n.nodeType===3) translate(n,'');
+      else if(n.hasAttributes()) for(const a of ['aria-label','placeholder','title']) if(n.hasAttribute(a)) translate(n,a);
+    } while ((n=walker.nextNode()));
+  }
+  function metadata(){
+    document.documentElement.lang = pick('zh-CN','en');
+    document.title = pick(...titles);
+    const canonical=document.querySelector('link[rel=canonical]');
+    canonical.href=document.querySelector('link[hreflang="'+document.documentElement.lang+'"]').href;
+    document.querySelector('meta[property="og:url"]').content=canonical.href;
+    const facts=document.getElementById('page-facts');
+    const graph=JSON.parse(facts.textContent);
+    const record=graph.mainEntityOfPage || graph['@graph'].find(n=>n.hasPart?.['@type']==='Question');
+    if(graph['@type']==='WebApplication' && graph.description)graph.description=pick(...descriptions);
+    const locale=document.documentElement.lang;
+    if(record && record.inLanguage!==locale){
+      Object.assign(record,{inLanguage:locale,url:canonical.href,'@id':canonical.href+'#page',name:document.title,description:pick(...descriptions)});
+      const question=record.hasPart;
+      Object.assign(question,{inLanguage:locale,'@id':canonical.href+'#field-note',name:pick(...["假设领到 1,000 元，就能覆盖申报成本吗？","Would a ¥1,000 grant cover my costs?"])});
+      question.acceptedAnswer.text=pick(...["假设到账 1,000 元，另节约 100 元，新增投入 1,450 元，其他项为零，净收益为 −350 元。还差 350 元才能保本。这是测算，未核实获批或到账。","Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment."]);
+      facts.textContent=JSON.stringify(graph);
+    }
+    for (const el of document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]')) el.content=pick(...descriptions);
+    for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) el.content=document.title;
+    document.querySelector('meta[property="og:locale"]').content=pick('zh_CN','en_US');
+    document.querySelector('meta[property="og:locale:alternate"]').content=pick('en_US','zh_CN');
+  }
+  function apply(){
+    for (const b of document.querySelectorAll('[data-language]')) {
+      b.textContent=pick('EN','中文');
+      b.lang=pick('en','zh-CN');
+      b.setAttribute('aria-label',pick('EN · Switch to English','中文 · 切换为中文'));
+    }
+    const other=document.querySelector('#field-note .note-language');
+    if(other) {
+      other.textContent=pick('English','中文');
+      other.lang=other.hreflang=pick('en','zh-CN');
+      other.setAttribute('href',pick(document.documentElement.dataset.entry==='en'?'./':'en/',document.documentElement.dataset.entry==='en'?'../?lang=zh':'./?lang=zh'));
+    }
+    localize(document.body);
+  }
+  async function copyLink(button,link){
+    link=new URL(String(link),location.href);
+    if(link.protocol==='file:'){
+      const publicLink=new URL(document.querySelector('link[rel=canonical]').href);
+      publicLink.search=link.search;publicLink.hash=link.hash;link=publicLink;
+    }
+    link.searchParams.set('via','share');
+    let s=button.nextElementSibling;
+    if (!s?.matches('.share-feedback')) {
+      s=document.createElement('span'); s.className='share-feedback'; s.role='status'; button.after(s);
+    }
+    s.replaceChildren();
+    try {
+      await navigator.clipboard.writeText(String(link));
+      resultPath.mark('link_copied');
+      s.textContent=pick('已复制链接','Link copied');
+      setTimeout(()=>{if(!s.children.length)s.replaceChildren()},2500);
+    } catch {
+      const f=document.createElement('input'); f.value=link; f.readOnly=true;
+      f.className='copy-link-field'; f.setAttribute('aria-label',pick('手动复制链接','Copy link manually'));
+      s.append(f); f.focus(); f.select();
+    }
+  }
+  metadata();
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('[data-language]'))return;
+    english=!english;
+    const lang=pick('zh','en');
+    try {localStorage.setItem(key,lang)} catch {}
+    if (valid(choice)) {
+      const u=new URL(location.href); u.searchParams.set('lang',lang);
+      try {history.replaceState(history.state,'',u)} catch {}
+    }
+    metadata(); apply();
+    window.dispatchEvent(new Event('site-language'));
+  });
+  document.addEventListener('DOMContentLoaded',()=>{
+    apply();
+    if (live) new MutationObserver(records=>{
+      if(!english)return;
+      for (const r of records) {
+        if (r.type==='characterData') localize(r.target);
+        else for(const n of r.addedNodes) localize(n);
+      }
+    }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  });
+  return {pick,localize,apply,copyLink,get english(){return english}};
+})();
+
+</script>
+<style>
+button[data-ask]{min-height:44px;color:inherit;background:transparent;border:0;text-align:start;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-size:14px;font-weight:650;padding:6px 0;letter-spacing:normal;line-height:1.5;white-space:normal;cursor:pointer}
+#help-brief{box-sizing:border-box;position:fixed;inset:0;width:min(480px,calc(100vw - 24px));height:fit-content;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);margin:auto;padding:20px 24px 16px;background:#fff;color:#192635;color-scheme:light;font:400 15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:normal;overflow:auto;overscroll-behavior:contain;border:0;border-radius:16px;text-align:left;box-shadow:0 18px 60px #0003;z-index:999}
+#help-brief::backdrop{background:#091624a6}
+#help-brief [hidden]{display:none!important}
+#help-brief form,#help-brief section{display:block;border:0;padding:0;margin:0;background:none;max-width:100%}
+#help-brief h2{font-family:inherit;font-size:23px;font-weight:700;line-height:1.28;letter-spacing:-.02em;color:inherit;margin:8px 0}
+#help-brief p{font-size:14px;line-height:1.55;color:#46586a;margin:8px 0 12px}
+#help-brief .brief-head,#help-brief .brief-contact{display:flex;align-items:center;justify-content:space-between;gap:0 12px;font-size:14px;font-weight:600;flex-wrap:wrap}
+#help-brief .brief-contact{border-top:1px solid #d8e1e7;padding-top:8px;margin-top:16px}
+#help-brief label{font:inherit;color:inherit;display:block;margin:12px 0 6px;font-weight:650}
+#help-brief select,#help-brief textarea{box-sizing:border-box;display:block;margin:0 0 8px;width:100%;height:auto;min-height:44px;font:inherit;font-size:16px;background:#f6f8fa;color:#192635;border:1px solid #798da0;border-radius:8px;padding:10px;resize:vertical}
+#help-brief textarea::placeholder{color:#53667a}
+#help-brief button,#help-brief a{display:inline-flex;width:auto;align-items:center;justify-content:center;background:transparent;font:inherit;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:#134981;padding:4px 0;border:none;font-weight:650;cursor:pointer}
+#help-brief button.brief-primary{font:inherit;background:#134981;color:white;text-decoration:none;padding:10px 16px;border-radius:8px;margin-right:10px;font-weight:650}
+#help-brief :focus-visible,button[data-ask]:focus-visible{outline:3px solid #3988eb;outline-offset:2px}
+#help-brief #brief-error{color:#991733}
+#help-brief #draft-feedback{font-weight:650;color:#134981}
+#help-brief [aria-invalid=true]{border:2px solid #991733}
+#help-brief p:empty{margin:0}
+#help-brief .brief-contact strong{user-select:all}
+@media(max-width:460px){#help-brief{padding:12px 16px}}
+@media print{button[data-ask],#help-brief{display:none!important}}
+
+.verify-set{border-block-start:1px solid var(--rule);padding:16px;color:var(--ink)}
+.verify-set strong{font-size:16px}
+.verify-set output{float:right;font:650 14px/1.7 ui-monospace,monospace;color:var(--accent)}
+.policy .verify-set label{display:flex;gap:12px;align-items:center;min-height:44px;font-size:15px;margin:0;line-height:1.5;cursor:pointer;color:var(--ink);font-weight:450}
+.policy .verify-set input{width:19px;height:19px;accent-color:#134981;flex:none;margin:0}
+.verify-set a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:650;color:var(--accent);text-underline-offset:4px}
+#net-bridge p{color:var(--quiet);font-size:15px;margin:8px 0 0}
+#net-bridge button[data-ask]{color:var(--accent);background:transparent}
+#netcalc [aria-invalid=true]{border:2px solid #c44e36}
+@media print{.verify-set{display:none}}
+</style>
+<script>
+// Optional follow-up for the standalone web edition. No network submission or payment.
+(() => {
+  const product = "FreeGrant";
+  const [headline, scope, example] = [["梳理副业投入与成本", "Review the costs of a side project"], ["就副业的成本和试点计划咨询 Andy。政策资格请向主管部门确认，这里不代办申报。", "Discuss project costs and a pilot with Andy. Ask the issuing authority about eligibility. No filing service."], ["例如，为自由职业者开课，如何控制试点支出？", "How can I budget for a course pilot for freelancers?"]];
+  const T = pair => siteUI.pick(...pair);
+  const incoming = new URL(location.href).searchParams;
+  const source = incoming.get('via') === 'share' ? 'share' :
+    incoming.has('utm_source') ? 'campaign' : document.referrer ? 'referral' : 'direct';
+  // No identifiers, query strings or user input. Count the first event of each kind per visit.
+  const seen = new Set();
+  function mark(event) {
+    if (seen.has(event)) return;
+    seen.add(event);
+    const key = product + '.journey.v1';
+    try {
+      const counts = JSON.parse(sessionStorage.getItem(key) || '{}');
+      const bucket = counts[source] || {};
+      bucket[event] = (Number(bucket[event]) || 0) + 1;
+      counts[source] = bucket;
+      sessionStorage.setItem(key,JSON.stringify(counts));
+    } catch { /* Optional, including when storage is unavailable. */ }
+    window.dispatchEvent?.(new CustomEvent('journey',{detail:{product,source,event}}));
+  }
+  mark('open');
+  function openBrief() {
+    if (document.querySelector('#help-brief')) return;
+    mark('brief_open');
+    const dialog = document.createElement('dialog');
+    dialog.id = 'help-brief';
+    dialog.setAttribute('aria-labelledby','brief-title');
+    const tr = siteUI.pick;
+    dialog.innerHTML = `<div class="brief-head"><span>${product} · Andy</span>
+    <button type="button" id="brief-close">${tr('关闭','Close')}</button></div>
+    <h2 id="brief-title">${T(headline)}</h2>
+    <p>${T(scope)} ${tr('范围与费用由双方确认。','Agree on scope and fees with Andy.')}</p>
+    <form id="draft-form" novalidate autocomplete="off">
+     <label for="draft-goal">${tr('为谁做，想解决什么问题？','Who is this for and what needs to change?')}</label>
+     <textarea id="draft-goal" maxlength="280" rows="3" required placeholder="${T(example)}" aria-describedby="brief-error privacy-note"></textarea>
+     <label for="draft-when">${tr('预计何时开始？','When would you like to start?')}</label>
+     <select id="draft-when" required aria-describedby="brief-error">
+       <option value="">${tr('选择时间','Choose a timeframe')}</option>
+       <option>${tr('一周内','Within a week')}</option><option>${tr('一个月内','Within a month')}</option><option>${tr('一个季度内','Within a quarter')}</option>
+     </select>
+     <p id="privacy-note">${tr('仅在此页起草，不会发送或保存。请勿填写敏感信息。','Local draft only. Nothing is saved or sent. Omit private details.')}</p>
+     <p id="brief-error" role="alert"></p>
+     <button type="submit" class="brief-primary">${tr('生成咨询草稿','Prepare draft')}</button>
+    </form>
+    <section id="brief-ready" hidden>
+      <label for="draft-result">${tr('咨询草稿 · 待你发送','Draft · send it yourself')}</label>
+      <textarea id="draft-result" readonly rows="5" dir="auto"></textarea>
+      <button class="brief-primary" id="draft-copy" type="button">${tr('复制草稿','Copy draft')}</button>
+      <button id="draft-edit" type="button">${tr('返回修改','Edit')}</button>
+    </section>
+    <div class="brief-contact"><span>${tr('微信','WeChat')} <strong>AIPMAndy</strong></span>
+      <button type="button" id="draft-id">${tr('复制微信号','Copy WeChat ID')}</button>
+      <a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">${tr('查看 Andy 的服务 ↗','Andy’s services ↗')}</a></div>
+    <p role="status" id="draft-feedback"></p>`;
+    const qs = id => dialog.querySelector('#'+id);
+    const form=qs('draft-form'), ready=qs('brief-ready'), goal=qs('draft-goal'), when=qs('draft-when');
+    const output=qs('draft-result'), feedback=qs('draft-feedback'), error=qs('brief-error');
+    const clear=()=>{ [goal,when].forEach(el=>el.removeAttribute('aria-invalid')); error.textContent='';feedback.textContent=''; };
+    form.oninput=clear;
+    form.onsubmit=e=>{
+      e.preventDefault();clear();
+      const invalid=goal.value.trim().replace(/\s+/g,'').length<8 ? goal : !when.value ? when : null;
+      if(invalid){
+        error.textContent=invalid===goal?tr('请用至少 8 个字说明对象和问题。','Describe your audience and goal in at least 8 characters.'):tr('请先选择开始时间。','Choose a start time.');
+        invalid.setAttribute('aria-invalid','true');invalid.focus();return;
+      }
+      output.value=[product+' · '+T(headline),goal.value.trim(),tr('预计开始 · ','Start · ')+when.value,
+        tr('请确认能否协助、交付范围与费用。','Could you confirm availability, deliverables and fees?')].join('\n');
+      form.hidden=true;ready.hidden=false;output.focus();mark('draft_ready');
+    };
+    async function copy(el, text, done, event){
+      try {await navigator.clipboard.writeText(text);feedback.textContent=done;mark(event);}
+      catch {
+        feedback.textContent=tr('请手动选择并复制。','Select and copy manually.');
+        if (el===output) {el.focus();el.select();}
+        else {const range=document.createRange();range.selectNodeContents(el);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);}
+      }
+    }
+    qs('draft-copy').onclick=()=>copy(output,output.value,tr('已复制，需自行发送给 Andy。','Draft copied. Send it to Andy yourself.'),'draft_copied');
+    qs('draft-id').onclick=()=>copy(dialog.querySelector('.brief-contact strong'),'AIPMAndy',tr('已复制微信号 AIPMAndy','WeChat ID copied · AIPMAndy'),'id_copied');
+    qs('draft-edit').onclick=()=>{clear();ready.hidden=true;form.hidden=false;goal.focus();};
+    qs('brief-close').onclick=()=>dialog.close();
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);dialog.showModal();qs('brief-close').focus();
+  }
+  document.addEventListener('click',e=>{ if(e.target.closest('[data-ask]'))openBrief(); });
+  window.resultPath={mark};
+})();
+</script>
+<noscript><style>button.language{display:none!important}</style></noscript>
+<style>
+#field-note{display:block;box-sizing:border-box;max-width:70ch;width:calc(100% - 32px);margin:2rem auto;padding:1.25rem 0;border:0;border-top:1px solid currentColor;border-radius:0;background:transparent;box-shadow:none;color:inherit;font:inherit;text-align:start;overflow-wrap:anywhere;scroll-margin-top:7rem}
+#field-note h2{color:inherit;font-weight:650;line-height:1.42;font-size:clamp(1.12rem,2.1vw,1.4rem);letter-spacing:-.015em;margin:0 0 .5rem}
+#field-note p,#field-note details{margin:.5rem 0;padding:0;border:0;color:inherit;font-size:.98rem;line-height:1.65;max-width:none;background:none}
+#field-note summary,#field-note a{color:inherit;cursor:pointer;line-height:1.5;min-height:44px;padding:10px 0;box-sizing:border-box;font-size:.92rem;font-weight:600;letter-spacing:0;text-underline-offset:4px}
+#field-note summary{display:list-item}#field-note summary::after{display:none}
+#field-note .note-links{display:flex;flex-wrap:wrap;gap:0 1.1rem}#field-note a{display:inline-block;text-decoration:underline}
+#field-note :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#app #field-note{width:100%;font-size:.91rem;margin:1.25rem 0 0}
+#app #field-note h2{font-size:1.03rem}#app #field-note p{font-size:.9rem}
+</style>
+</head><body>
+<a class="jump-main" href="#finder">Skip to content</a>
+<header><div class="wrap"><nav><a href="#finder" class="mark"><svg viewBox="0 0 38 34" aria-hidden="true"><path fill="#ffcd77" d="M1 1h14l5 6h17v25H1Z"/><path fill="#fff" d="M5 10h28v18H5z"/><path fill="#62dfbc" d="M1 15h36l-5 18H1Z"/></svg>FreeGrant</a><a class="jump" href="#netcalc">Net benefit</a><a data-print-guide="true" class="jump" href="#print-guide">Print / PDF</a><a href="#brand-contact">Contact Andy</a><button type="button" class="language" data-language aria-label="中文 · 切换为中文" lang="zh-CN">中文</button></nav>
+<div class="mast"><div><div class="eyebrow">CHINA POLICY INDEX　/　27 NOV 2026</div><h1>Which benefits fit you?</h1>
+<p>Browse by audience or keyword. Confirm eligibility and dates with the official sources. This is an independent guide.</p></div>
+<div class="stat"><b>23</b><span>entries</span><b>33</b><span>sources</span></div></div>
+<div class="paths" role="group" aria-label="Browse by audience">
+<button data-group="" aria-pressed="true">All</button>
+<button data-group="F01 F02 T04 P01 P02 E10 B02">Individuals</button>
+<button data-group="E01 E02 E03 E04 E05 E06 E07 E08 E09 B01 T01 T02 T03 R01 R02 M01">Businesses</button>
+<button data-group="P02 E04 E05 E06 E08 R01 R02">AI &amp; open source</button>
+<button data-group="T01 T02 T03 T04">Tax relief</button></div>
+</div></header>
+<noscript><p style="max-width:68ch;margin:1rem auto;padding:0 16px">The interactive tools require JavaScript. <a style="color:inherit;text-decoration:underline" href="#field-note">Read the example without JavaScript</a> · <a style="color:inherit;text-decoration:underline" href="../" lang="zh-CN" hreflang="zh-CN" translate="no">中文</a></p></noscript>
+<main><section id="finder"><aside><h2>Filters</h2>
+<div class="filters"><label>Search policies<input id="query" type="search" placeholder="AI, tax…"></label><label>Region<select id="region"><option value="">All</option><option value="上海">Shanghai</option><option value="北京">Beijing</option><option value="全国">National</option></select></label><label>Benefit type<select id="kind"><option value="">All</option><option value="现金">Cash</option><option value="节税">Tax relief</option><option value="资源">Resources</option><option value="订单">Orders</option><option value="入口">Portal</option></select></label><label>Priority<select id="priority"><option value="">All</option><option value="P0">P0</option><option value="P1">P1</option><option value="P2">P2</option><option value="条件限定">Restricted</option></select></label></div><button id="reset" class="secondary">Reset all</button>
+<p class="sub">P0 means check first. Caps are not payouts. Check the latest official eligibility rules and deadlines.</p><a href="../data/policies.json">Open data ↗</a></aside>
+<div class="results"><div class="toolbar"><span id="count" role="status"></span><button id="expand" class="secondary">Expand results</button><button id="export">Export progress</button></div><p class="sub">Progress lasts for this session only. Export before leaving. Keep sensitive information out.</p><div id="list"><details class="policy" id="F01" data-region="上海 / 全国" data-kind="现金·普惠" data-priority="P0"><summary><div class="meta"><span>F01</span><span>Shanghai / National</span><span>General payment</span><span>P0</span></div><h3>Childcare allowance</h3><div class="amount">¥3,600 per child per year, subject to eligible months</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2026年度已开通；出生当年或次年首次申请，续领按年度办理。</p><h3>Eligibility</h3><ul><li lang="zh-CN">孩子在上海登记户籍且不满3岁；父母一方或其他监护人履行抚养义务；未重复申领。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">微信/支付宝搜“育儿补贴”或随申办育儿补贴专区。</li><li lang="zh-CN">先查2026年度状态；首次申请按提示提交，已领者核对后续领。</li><li lang="zh-CN">关注随申办免申即享推送；核对审核、收款人及实际到账。</li><li lang="zh-CN">2022—2024年出生且错过首次申请者，查看延长通道，2026-12-31截止。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">出生医学证明、户籍信息、监护人身份、本人收款信息；按系统要求提供。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">父母双方不得重复提交；外地生活不等同外地户籍；不得向所谓代办人提供验证码。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/nw17239/20260107/0d4596eea88646b4bdc09f0dca35ac48.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/gwk/search/content/4033fa8cecda4cf28fcf39b74ff5d788" target="_blank" rel="noopener" lang="zh-CN">上海育儿补贴实施方案</a> · <a href="https://www.shanghai.gov.cn/nw17239/20260107/0d4596eea88646b4bdc09f0dca35ac48.html" target="_blank" rel="noopener" lang="zh-CN">2026育儿补贴操作指南</a> · <a href="https://www.shanghai.gov.cn/gwk/search/content/d36077e07001445295b4617756bf55c8" target="_blank" rel="noopener" lang="zh-CN">育儿补贴一件事及免申即享</a> · <a href="https://www.shanghai.gov.cn/xbhygq/20260722/4ae76ba3de9e4586970c20154c1cba59.html" target="_blank" rel="noopener" lang="zh-CN">2022—2024年出生儿童首次申请延期通知</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-F01">My progress</label><select id="status-F01" data-status="F01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="F02" data-region="上海 / 参保地" data-kind="现金·待遇" data-priority="P0"><summary><div class="meta"><span>F02</span><span>Shanghai / Insured region</span><span>Benefit</span><span>P0</span></div><h3>Maternity allowance and missed benefits</h3><div class="amount">Based on insurance and applicable rules at birth</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">核查历史申领；不假设补领一定可行。</p><h3>Eligibility</h3><ul><li lang="zh-CN">实际生育或符合规定的情形；满足当时的生育保险条件。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">登录随申办搜索“生育保险待遇申领”，或查生育时参保地医保平台。</li><li lang="zh-CN">下载生育月份前后的参保记录、津贴历史与医疗结算记录。</li><li lang="zh-CN">若异地生育或漏领，拨打参保地12393确认申领时限和材料，再按答复提交。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">参保记录、医疗机构材料、已领取记录、收款账户。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">2026年修订规则不能直接倒推早期生育；以当时政策为准，不同地区不重复领。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/gwk/search/content/79e981546eaf4727ae47502f4de955b8" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/gwk/search/content/79e981546eaf4727ae47502f4de955b8" target="_blank" rel="noopener" lang="zh-CN">上海生育保险政策（2026年修订，按生育时点核对）</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-F02">My progress</label><select id="status-F02" data-status="F02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="P01" data-region="上海" data-kind="现金·培训" data-priority="P0"><summary><div class="meta"><span>P01</span><span>Shanghai</span><span>Training</span><span>P0</span></div><h3>Early-stage founder training</h3><div class="amount">¥1,800 per session, up to three sessions</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2026-01-01至2030-12-31；证书颁发后12个月内申请。</p><h3>Eligibility</h3><ul><li lang="zh-CN">本市创业3年内创业组织负责人、法定代表人或持股合伙人。</li><li lang="zh-CN">参加获认可的不同创业初创期培训项目并取得合格证书。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">拨打12333，问注册区就业促进中心：在册创业初创期培训项目、机构名单、线上/线下、收费和报班时间。</li><li lang="zh-CN">只报名主管部门确认的项目；核对人在北京能否参加及实操考核要求。</li><li lang="zh-CN">完成培训及考核；取证后在一网通办搜索“创业培训补贴”或到区就业促进中心申领。</li><li lang="zh-CN">核对公示与社保卡银行账户入账。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照或持股证明、身份信息、培训合格证书、社保卡金融账户；具体以办事指南为准。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">同一培训项目仅一次；3次为个人总上限，不因两张执照翻倍；先问费用，净收益可能不为正。</li></ul><p><a class="entry" href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/gwk/search/content/t0035_1438023" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2025〕30号 创业培训</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-P01">My progress</label><select id="status-P01" data-status="P01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="P02" data-region="上海" data-kind="现金·培训" data-priority="P0"><summary><div class="meta"><span>P02</span><span>Shanghai</span><span>Training</span><span>P0</span></div><h3>AI skills certification</h3><div class="amount">¥1,950–4,550 by level, adjusted by status</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2026目录3月1日起实施；一般证书颁发后12个月内申领。</p><h3>Eligibility</h3><ul><li lang="zh-CN">AI训练师等在补贴目录内；由认可评价机构发证。</li><li lang="zh-CN">沪籍不代表当然符合条件：在职、灵活就业、其他身份按真实状态审核；在职通常取证后在沪就业6个月按80%。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">打开2026目录，优先查AI训练师、数字化解决方案设计师、计算机程序设计员。</li><li lang="zh-CN">通过12333核对评价机构、报考等级条件、考试费用、本人就业参保身份、跨省工作限制；不先买课。</li><li lang="zh-CN">通过正规评价取得证书，按对应身份满足附加条件。</li><li lang="zh-CN">随申办搜索“职业技能提升补贴申请”填写提交，跟踪到账。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">合法技能证书、身份、就业/参保信息、必要的岗位材料和收款账户。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">灵活就业等部分身份可按100%，在职通常80%；同工种同等级不能重复，更低等级不能回头领；不得虚构失业。</li></ul><p><a class="entry" href="https://rsj.sh.gov.cn/trdhy_17355/20260525/bfbb3b8e546244c286de51aa22cacf95.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://rsj.sh.gov.cn/tjypx_17728/20250425/t0035_1432106.html" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2025〕7号 技能提升补贴</a> · <a href="https://rsj.sh.gov.cn/tjypx_17737/20260116/t0035_1438001.html" target="_blank" rel="noopener" lang="zh-CN">2026上海职业技能补贴目录</a> · <a href="https://rsj.sh.gov.cn/dzb/rsj/2026-03-26/aid/04-01.html" target="_blank" rel="noopener" lang="zh-CN">2026年A/B/C类技能补贴标准</a> · <a href="https://rsj.sh.gov.cn/trdhy_17355/20260525/bfbb3b8e546244c286de51aa22cacf95.html" target="_blank" rel="noopener" lang="zh-CN">上海技能补贴办理说明</a> · <a href="https://rsj.sh.gov.cn/trdgzbldfqk_17404/20261013/t0035_1444171.html" target="_blank" rel="noopener" lang="zh-CN">上海人社局关于AI类技能项目的说明</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-P02">My progress</label><select id="status-P02" data-status="P02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E01" data-region="上海" data-kind="现金·费用返还" data-priority="P1"><summary><div class="meta"><span>E01</span><span>Shanghai</span><span>Reimbursement</span><span>P1</span></div><h3>Startup social insurance</h3><div class="amount">50% of the lower contribution base for covered insurance, up to eight people</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">注册36个月以内；吸纳就业满6个月后核对申报周期。</p><h3>Eligibility</h3><ul><li lang="zh-CN">本市注册的小微企业、个体工商户等；负责人符合户籍或证件条件。</li><li lang="zh-CN">吸纳符合规定的本市劳动者就业满6个月，依法参保，登记、缴费与申领主体一致。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">用一网通办或社保系统查真实用工和每人参保月份。</li><li lang="zh-CN">给注册地址街道社区事务受理服务中心打电话，核对负责人本人能否计入、员工口径、异地办公影响、月份追补和两主体历史。</li><li lang="zh-CN">满足条件后申请“初创期创业组织社会保险补贴”，按要求提交并跟踪核定。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、负责人身份、劳动合同、社保与就业登记、补贴申请表及单位账户。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">同一负责人创办多个组织只能享受一次，不能公司与个体户各领一次；不为返还社保而虚构雇员。</li></ul><p><a class="entry" href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/202308bmgfxwj/20230504/ee335ef455a04111ab3684cc1e991220.html" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2023〕1号 创业扶持</a> · <a href="https://www.shanghai.gov.cn/nw17239/20260604/6a2177a08c0f47d094dfc6061efad17a.html" target="_blank" rel="noopener" lang="zh-CN">2026初创期创业组织社保补贴经办提示</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E01">My progress</label><select id="status-E01" data-status="E01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E02" data-region="上海" data-kind="现金·普惠" data-priority="条件限定"><summary><div class="meta"><span>E02</span><span>Shanghai</span><span>General payment</span><span>Restricted</span></div><h3>First-time founder grant</h3><div class="amount">One-time payment of ¥8,000</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">首次创业满一年且符合身份等要求后查办理期限。</p><h3>Eligibility</h3><ul><li lang="zh-CN">首次本市创办；注册时为沪籍毕业两年内高校毕业生或本市就业困难人员；至少一人依法缴纳城镇职工社保满6个月。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">核对创办历史与注册时身份，不符合直接跳过。</li><li lang="zh-CN">符合者进入首次创业补贴办事指南，下载申请表，向注册区经办机构提交。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、负责人身份、社保卡银行账户、申请表及系统需要的证明。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">沪籍或新公司本身不足以满足条件；第二张执照不重置首次创业。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/affairs_affairs/0595cbd5c4974649b9cfb03b3d217daf.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/202308zcjd/20230504/bf3ba454377947389d4c10af285a6fe9.html" target="_blank" rel="noopener" lang="zh-CN">上海创业扶持政策问答</a> · <a href="https://www.shanghai.gov.cn/affairs_affairs/0595cbd5c4974649b9cfb03b3d217daf.html" target="_blank" rel="noopener" lang="zh-CN">一网通办首次创业一次性补贴办事指南</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E02">My progress</label><select id="status-E02" data-status="E02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E03" data-region="上海" data-kind="现金·费用返还" data-priority="条件限定"><summary><div class="meta"><span>E03</span><span>Shanghai</span><span>Reimbursement</span><span>Restricted</span></div><h3>Incubator space reimbursement</h3><div class="amount">Eligible expenses up to ¥10,000</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">入孵到注册期间、最长6个月；按经办规则办理。</p><h3>Eligibility</h3><ul><li lang="zh-CN">先进入市级创业孵化示范基地，孵化期内成功注册符合条件创业组织。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">向区就业促进中心核对市级示范基地资质和入孵时间。</li><li lang="zh-CN">已有公司先查历史是否符合；准备新创业的团队在签场地前问清流程。</li><li lang="zh-CN">用真实工位租赁及支付凭证向经办部门申请。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">孵化协议、入孵和注册时间证明、发票、付款记录。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">不是所有现有公司都能追补；不能把注册后普通房租当作注册前孵化费。</li></ul><p><a class="entry" href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/202308zcjd/20230504/bf3ba454377947389d4c10af285a6fe9.html" target="_blank" rel="noopener" lang="zh-CN">上海创业扶持政策问答</a> · <a href="https://www.shanghai.gov.cn/202308bmgfxwj/20230504/ee335ef455a04111ab3684cc1e991220.html" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2023〕1号 创业扶持</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E03">My progress</label><select id="status-E03" data-status="E03"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E04" data-region="上海·徐汇" data-kind="现金·择优" data-priority="P1"><summary><div class="meta"><span>E04</span><span>Xuhui, Shanghai</span><span>Competitive grant</span><span>P1</span></div><h3>Xuhui solo founder seed fund</h3><div class="amount">Up to ¥100,000</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">政策2025-12-30起试行两年；具体资金批次未核实开放。</p><h3>Eligibility</h3><ul><li lang="zh-CN">依法经营，团队一般不超过10人；优秀超级创业者经评审；园区及属地条件需预审。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">在徐汇区政府检索“超级创业者社区”，联系区科委或模速空间、北杨AI创新小镇、阿里亲橙等社区。</li><li lang="zh-CN">发1页项目介绍、产品链接、真实用户/客户和团队情况，明确现注册地及北京办公事实。</li><li lang="zh-CN">书面问清申报窗口、迁入与实际办公条件、资金拨付和验收要求、是否排他。</li><li lang="zh-CN">获取明确预审结果后再决定入驻，按官方表单提交。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、人员规模、商业计划书、真实业务/技术证明、入驻资料（如要求）。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">上限非普惠；不能只挂靠地址；不把免费工位或算力券算作现金。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/tszczq-cxcyqj4/20260311/c0b5a543e9254c6abef440950e14968f.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/tszczq-cxcyqj4/20260311/c0b5a543e9254c6abef440950e14968f.html" target="_blank" rel="noopener" lang="zh-CN">徐汇超级创业者社区扶持办法</a> · <a href="https://www.shanghai.gov.cn/nw4411/20261122/830a69b6f3fb4f79a2b224006d15b77f.html" target="_blank" rel="noopener" lang="zh-CN">2026年11月徐汇OPC社区公开动态</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E04">My progress</label><select id="status-E04" data-status="E04"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E05" data-region="上海·临港" data-kind="现金·择优" data-priority="P1"><summary><div class="meta"><span>E05</span><span>Lingang, Shanghai</span><span>Competitive grant</span><span>P1</span></div><h3>Lingang open-source AI tools and skills award</h3><div class="amount">Up to ¥1 million per year</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">措施2026-03-25起有效3年；专项申报窗口尚未核实。</p><h3>Eligibility</h3><ul><li lang="zh-CN">在临港开展真实创新创业的OPC、重点赛道，经认定；奖励细则和指标需咨询。</li><li lang="zh-CN">历史优质OPC认定要求注册满6个月、至少1名全职参保人员，创新条件至少2项；并非开源奖励已确认的全部条件。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">登录临港政策原文，定位第三条第2项。</li><li lang="zh-CN">选1—3个可运行、有技术创新和真实采用的开源项目；整理仓库、release、许可证、贡献、用户、技术验证与公司知识产权归属。</li><li lang="zh-CN">联系临港OPC社区，参考上一批认定咨询电话021-68286809，确认当前联系方式、开源奖励独立申请办法、历史成果能否计入、属地要求和可否叠加。</li><li lang="zh-CN">先拿书面预审，再考虑真实落地及材料提交；不为补贴而迁址或大额投入。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、技术成果、社保、财务、客户合同/验收、AI工具调用记录、入驻证明、申请表；具体以奖励批次为准。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">2026年优质OPC历史认定5月14日截止；网页发布日期晚于该截止日期，不能当成当前窗口；最高100万非保证，和优质OPC奖励未确认能叠加。</li></ul><p><a class="entry" href="https://www.lingang.gov.cn/html/website/lg/index/government/gonggaogongshi/qitagongshi/2055121549109821442.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.lingang.gov.cn/erroritem/2026-03-26/33C15782-22F4-7C16-B767-365C6D4EC692.pdf" target="_blank" rel="noopener" lang="zh-CN">沪自贸临管委〔2026〕19号 临港超级个体措施</a> · <a href="https://www.lingang.gov.cn/html/website/lg/index/government/gonggaogongshi/qitagongshi/2055121549109821442.html" target="_blank" rel="noopener" lang="zh-CN">临港2026优质OPC认定历史批次</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E05">My progress</label><select id="status-E05" data-status="E05"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E06" data-region="上海·徐汇" data-kind="现金·择优" data-priority="P2"><summary><div class="meta"><span>E06</span><span>Xuhui, Shanghai</span><span>Competitive grant</span><span>P2</span></div><h3>Xuhui AI developer tools award</h3><div class="amount">Up to ¥1 million</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">试行两年；具体申报细则与窗口需确认。</p><h3>Eligibility</h3><ul><li lang="zh-CN">研发适配超级创业者的AI开发工具或中间件，真实使用度和影响力突出，经认定。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">整理下载量、活跃用户、独立贡献、依赖项目、实际客户及可运行演示。</li><li lang="zh-CN">向徐汇科委或OPC社区咨询第11条兑现口径和实际经营条件。</li><li lang="zh-CN">仅在确认符合的情况下提交项目及技术证据。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">产品演示、开源许可、真实使用证据、企业信息、技术研发证明。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">开源项目数量或Star不能等同于获奖资格；区内同类政策从高不重复。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/tszczq-cxcyqj4/20260311/c0b5a543e9254c6abef440950e14968f.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/tszczq-cxcyqj4/20260311/c0b5a543e9254c6abef440950e14968f.html" target="_blank" rel="noopener" lang="zh-CN">徐汇超级创业者社区扶持办法</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E06">My progress</label><select id="status-E06" data-status="E06"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E07" data-region="上海" data-kind="现金·竞赛" data-priority="P1"><summary><div class="meta"><span>E07</span><span>Shanghai</span><span>Prize</span><span>P1</span></div><h3>Shanghai entrepreneurship competition</h3><div class="amount">Company caps of ¥100k or ¥200k, team caps of ¥50k or ¥100k by tier</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">监控上海创业计划大赛、创业新秀及国家级赛事；当前可报名批次未核实。</p><h3>Eligibility</h3><ul><li lang="zh-CN">获得政策认可的市级或国家级竞赛优胜；组织/团队分类及获奖后的条件符合要求。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">在上海人社局和区人社局搜“创业计划大赛”“创业新秀”。</li><li lang="zh-CN">问12333或赛事主办方：本赛事是否纳入助力发展金、奖项等级、是否需落地、能否叠加。</li><li lang="zh-CN">挑成熟项目报名；用同一套路演与可验证客户证据复用到允许的赛事。</li><li lang="zh-CN">获奖后按正式通知提交拨付申请并核对账户。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">赛事报名、营业执照或团队资料、项目BP、获奖文件、资金申请材料。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">赛事普通获奖不必然符合此补贴；避免参赛成本超过净收益；同项目规则先核对。</li></ul><p><a class="entry" href="https://www.shanghai.gov.cn/202308zcjd/20230504/bf3ba454377947389d4c10af285a6fe9.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/202308bmgfxwj/20230504/ee335ef455a04111ab3684cc1e991220.html" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2023〕1号 创业扶持</a> · <a href="https://www.shanghai.gov.cn/202308zcjd/20230504/bf3ba454377947389d4c10af285a6fe9.html" target="_blank" rel="noopener" lang="zh-CN">上海创业扶持政策问答</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E07">My progress</label><select id="status-E07" data-status="E07"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E08" data-region="上海" data-kind="现金·专项" data-priority="P2"><summary><div class="meta"><span>E08</span><span>Shanghai</span><span>Special fund</span><span>P2</span></div><h3>Shanghai tech SME innovation fund</h3><div class="amount">¥200k, ¥600k, ¥800k or ¥1 million by tier</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">按年度“创·在上海”大赛；当前下一批窗口未核实。</p><h3>Eligibility</h3><ul><li lang="zh-CN">非上市、本市高新技术相关企业；上年度收入≤2亿元；研发费用≥50万元且占收入≥5%；职工≤500、研发人员占比≥10%等。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">核查上年度财务数据，若研发不足不为达标突击采购。</li><li lang="zh-CN">建立研发项目辅助账、技术实验、里程碑、研发人员及收入证据。</li><li lang="zh-CN">上海市科委查下一年度“创·在上海”通知，按区推荐和赛事流程申报。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">财务报表、研发费用及人员证明、技术方案、商业计划、知识产权、客户及验收资料。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">专项经费需专款专用；同一企业每年最多一项创新资金，累计资助次数限制；不是注册即领。</li></ul><p><a class="entry" href="https://stcsm.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/cxcysj/20260326/88fb47f4de65440d9b188f522ac76cf2.html" target="_blank" rel="noopener" lang="zh-CN">上海科技型中小企业技术创新资金管理办法</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E08">My progress</label><select id="status-E08" data-status="E08"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E09" data-region="上海" data-kind="现金·专项" data-priority="P2"><summary><div class="meta"><span>E09</span><span>Shanghai</span><span>Special fund</span><span>P2</span></div><h3>Entrepreneurship course development</h3><div class="amount">Up to ¥100,000 for the provider</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">政策2026—2030；精品课程评估批次需确认。</p><h3>Eligibility</h3><ul><li lang="zh-CN">符合要求的学校、培训机构或创业服务机构等；课程由市就业促进中心评估认定。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">将已有AI创业课程形成教学目标、案例、实操、考核及学习成果，先向区就业促进中心确认机构资质和征集安排。</li><li lang="zh-CN">不具资格则探讨与真实有资质机构合作，书面明确知识产权与收入归属。</li><li lang="zh-CN">根据征集和评估通知提交，不把个人培训补贴当成机构开发资助。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">机构资质、课程大纲、案例和师资、学员评估、版权证明。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">非普通自媒体课程自动获奖；资助给开发机构，项目用途按规定。</li></ul><p><a class="entry" href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.shanghai.gov.cn/gwk/search/content/t0035_1438023" target="_blank" rel="noopener" lang="zh-CN">沪人社规〔2025〕30号 创业培训</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E09">My progress</label><select id="status-E09" data-status="E09"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="E10" data-region="上海·临港" data-kind="现金·费用返还" data-priority="P2"><summary><div class="meta"><span>E10</span><span>Lingang, Shanghai</span><span>Reimbursement</span><span>P2</span></div><h3>Lingang relocation and rent</h3><div class="amount">Up to ¥108,000 for relocation or ¥5,000 per month for rent</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">专项执行标准、名额与当前窗口需核实。</p><h3>Eligibility</h3><ul><li lang="zh-CN">在临港真实创业并达到认定条件；实际住房、人才、社保等口径以经办要求为准。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">用临港OPC社区预审，同时问人才服务窗口安家、租房申请资格和是否要求实际居住。</li><li lang="zh-CN">只按实际住房支出、合法租赁及社保材料申请。</li><li lang="zh-CN">比较北京生活与临港实际落地成本；没有真实落地意愿直接跳过。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">人才认定、社保、劳动关系、合法租赁/住房凭证、收款账户。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">不能拿北京租房凭证冒充临港；安家补贴与租房补贴能否同时领未核实。</li></ul><p><a class="entry" href="https://www.lingang.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.lingang.gov.cn/erroritem/2026-03-26/33C15782-22F4-7C16-B767-365C6D4EC692.pdf" target="_blank" rel="noopener" lang="zh-CN">沪自贸临管委〔2026〕19号 临港超级个体措施</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-E10">My progress</label><select id="status-E10" data-status="E10"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="B01" data-region="北京" data-kind="现金·普惠" data-priority="条件限定"><summary><div class="meta"><span>B01</span><span>Beijing</span><span>General payment</span><span>Restricted</span></div><h3>Beijing first-time founder grant</h3><div class="amount">¥8,000 base, up to ¥10,000 with qualifying hires</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">北京注册起2年内申请；2026政策有延续支持，办理前核对细则。</p><h3>Eligibility</h3><ul><li lang="zh-CN">符合北京规定的重点群体；非京籍入乡创业须在本市乡镇真实登记经营、带动本市户籍劳动力就业等。</li><li lang="zh-CN">一般依法经营纳税满1年、创业者参保满6个月；入乡创业另有吸纳3名本市户籍劳动力、参保6个月等条件。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">查个体户实际注册地；如果不在北京，此项先跳过。</li><li lang="zh-CN">如在北京，拨12333向注册区核验创业人类别、乡镇范围、首次创业和真实就业条件。</li><li lang="zh-CN">满足后北京人社官网“法人办事—一次性创业补贴”或公众号单位办理。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、参保及真实就业记录、纳税经营证明、个人资格、单位银行账户。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">住北京不是北京创业补贴资格；不为8000元新办空壳或假招聘。</li></ul><p><a class="entry" href="https://www.beijing.gov.cn/hudong/bmwd/jsjbmyyt/2024jmwd/2024jmwd1/202412/t20241202_3954201.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://rsj.beijing.gov.cn/xxgk/2024zcwj/202406/t20240617_3717147.html" target="_blank" rel="noopener" lang="zh-CN">北京一次性创业补贴规定</a> · <a href="https://www.beijing.gov.cn/hudong/bmwd/jsjbmyyt/2024jmwd/2024jmwd1/202412/t20241202_3954201.html" target="_blank" rel="noopener" lang="zh-CN">北京一次性创业补贴申请入口和期限</a> · <a href="https://www.beijing.gov.cn/cs/gncs/zcwj/202603/t20260327_4568216.html" target="_blank" rel="noopener" lang="zh-CN">北京市2026年稳中有进措施</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-B01">My progress</label><select id="status-B01" data-status="B01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="B02" data-region="北京·昌平" data-kind="现金·竞赛" data-priority="P1"><summary><div class="meta"><span>B02</span><span>Changping, Beijing</span><span>Prize</span><span>P1</span></div><h3>Changping skills competition</h3><div class="amount">2026 prizes by rank · ¥10,000 / ¥7,000 / ¥5,000</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2026赛程9月结束；监控2027通知，不是现在可报名。</p><h3>Eligibility</h3><ul><li lang="zh-CN">按下一届赛项及报名人群条件；历史有AI动漫、机器人等技术项目，不能假定所有外地户籍都符合。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">订阅昌平区及北京人社职业技能评价平台，搜索“金蓝领”“职业技能大赛”“人工智能”。</li><li lang="zh-CN">有新通知后问参赛身份、费用、实操赛题、奖金发放及证书资格。</li><li lang="zh-CN">以已有技术Demo、技能作品参赛，获奖后查领奖与纳税安排。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">参赛报名、符合身份材料、作品与获奖文件。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">历史奖金非下一届承诺；不要把获证补贴和比赛奖金直接相加。</li></ul><p><a class="entry" href="https://rsj.beijing.gov.cn/ywsite/zyjd/gzdt/202606/t20260605_4688159.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://rsj.beijing.gov.cn/ywsite/zyjd/gzdt/202606/t20260605_4688159.html" target="_blank" rel="noopener" lang="zh-CN">2026昌平金蓝领赛事（历史案例）</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-B02">My progress</label><select id="status-B02" data-status="B02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="T01" data-region="全国" data-kind="节税·非补贴" data-priority="P0"><summary><div class="meta"><span>T01</span><span>National</span><span>Tax relief</span><span>P0</span></div><h3>Sole trader income tax relief</h3><div class="amount">50% relief on eligible taxable income up to ¥2 million</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2023-01-01至2027-12-31。</p><h3>Eligibility</h3><ul><li lang="zh-CN">个体工商户真实经营；查账和核定征收均可按规定享受。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">登录个体户电子税务局或经营所得申报端核对已预缴税。</li><li lang="zh-CN">核对申报表减免栏，必要时由会计依法更正或在汇缴多退少补。</li><li lang="zh-CN">同一人多个个体经营点按规定汇总经营所得，不把一个200万额度复制多份。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">实际合同、账簿、成本凭证、经营所得申报表。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">减半的是税额，不是收入、也不是无条件现金补助；正常经营不得人为拆分。</li></ul><p><a class="entry" href="https://www.chinatax.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5210453/content.html" target="_blank" rel="noopener" lang="zh-CN">财政部税务总局公告2023年第12号</a> · <a href="https://www.chinatax.gov.cn/chinatax/n810356/n3010387/c5220492/content.html" target="_blank" rel="noopener" lang="zh-CN">个体经营所得减半征税申报说明</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-T01">My progress</label><select id="status-T01" data-status="T01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="T02" data-region="全国" data-kind="节税·非补贴" data-priority="P0"><summary><div class="meta"><span>T02</span><span>National</span><span>Tax relief</span><span>P0</span></div><h3>Small business tax relief</h3><div class="amount">5% effective corporate rate and relief for qualifying local taxes and fees</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">延续至2027-12-31。</p><h3>Eligibility</h3><ul><li lang="zh-CN">小型微利企业：非限制禁止行业，年度应纳税所得额≤300万、从业≤300人、资产总额≤5000万；六税两费按各主体适用规则。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">企业电子税务局核对资产、人数、行业和预缴表，查看系统优惠匹配。</li><li lang="zh-CN">与会计分开测算公司税后利润、股东分配以及个体经营所得的总税费。</li><li lang="zh-CN">年终汇算复核实际条件，补漏减免；若多缴按税务流程申请退税。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">纳税申报表、账簿、人员及资产证明、业务合同。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">5%仅企业所得税，不代表所有税费；不把个人费用混入公司账；不把节税当补贴。</li></ul><p><a class="entry" href="https://www.chinatax.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5210453/content.html" target="_blank" rel="noopener" lang="zh-CN">财政部税务总局公告2023年第12号</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-T02">My progress</label><select id="status-T02" data-status="T02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="T03" data-region="全国" data-kind="节税·非补贴" data-priority="P0"><summary><div class="meta"><span>T03</span><span>National</span><span>Tax relief</span><span>P0</span></div><h3>Small taxpayer VAT threshold</h3><div class="amount">¥100,000 monthly or ¥300,000 quarterly, ¥1,000 daily for occasional sales</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">2026-01-01至2027-12-31。</p><h3>Eligibility</h3><ul><li lang="zh-CN">增值税小规模纳税人，按法定计税期间、应税销售额口径和起征点规则核定。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">分别确认公司与个体户纳税人类型和真实业务合同。</li><li lang="zh-CN">对照2026新增值税法及公告核算含税/不含税收入、专票与免税情形。</li><li lang="zh-CN">接近起征点前和会计核对，按真实纳税义务申报，保留凭证。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">销售明细、发票、合同、申报表。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">2026法制衔接须以现行起征点规则为准，不能照搬旧版“含本数”；严禁拆单、隐瞒或虚假延迟收入。</li></ul><p><a class="entry" href="https://www.chinatax.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://qingdao.chinatax.gov.cn/ssfg2019/zxwj/202602/t20260202_102196.html" target="_blank" rel="noopener" lang="zh-CN">财政部税务总局公告2026年第10号</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-T03">My progress</label><select id="status-T03" data-status="T03"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="T04" data-region="全国" data-kind="节税·非补贴" data-priority="P0"><summary><div class="meta"><span>T04</span><span>National</span><span>Tax relief</span><span>P0</span></div><h3>Family deductions and refunds</h3><div class="amount">Childcare or education · ¥2,000 per child per month. Actual tax savings vary.</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">现行规则；按年度确认与综合所得汇算。</p><h3>Eligibility</h3><ul><li lang="zh-CN">有对应真实家庭支出及扣除资格；符合个人所得税规则。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">打开个人所得税APP，核对2026专项附加扣除：婴幼儿照护、子女教育、赡养老人、住房等真实项目。</li><li lang="zh-CN">夫妻测算一方100%或双方50%的照护扣除，不重复；年度内不得随意变更分配。</li><li lang="zh-CN">在汇算期核对已预扣税与最终税额，若存在多缴依法申请退税。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">真实关系及扣除证明，按政策留存备查。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">扣除额不是退税额；没有多缴税不会凭空产生退税；经营所得与综合所得扣除规则须核对。</li></ul><p><a class="entry" href="https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479485.html" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://shanghai.chinatax.gov.cn/zcfw/rdwd/202602/t479485.html" target="_blank" rel="noopener" lang="zh-CN">上海税务2026婴幼儿照护扣除问答</a> · <a href="https://fgk.chinatax.gov.cn/zcfgk/c102440/c5213594/content.html" target="_blank" rel="noopener" lang="zh-CN">国发〔2023〕13号 专项附加扣除</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-T04">My progress</label><select id="status-T04" data-status="T04"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="R01" data-region="上海·临港/徐汇" data-kind="资源·费用支持" data-priority="P2"><summary><div class="meta"><span>R01</span><span>Lingang / Xuhui</span><span>Cost support</span><span>P2</span></div><h3>Lingang AI purchasing and Xuhui vouchers</h3><div class="amount">Lingang up to 80%, capped at ¥300k yearly. Xuhui vouchers up to ¥1 million by category.</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">政策有效不等于兑现批次开放；需核实。</p><h3>Eligibility</h3><ul><li lang="zh-CN">属地及OPC资格、认可采购品类、供应商与真实费用。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">先问经办单位哪些模型/API/算力服务可补、海外订阅发票是否认可、采购前是否需要备案。</li><li lang="zh-CN">仅采购已有业务需要的合格服务；保存合同、发票及支付使用记录。</li><li lang="zh-CN">区分先付后补、先用后付、代金券；记录实际现金返还或真实成本节约。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">采购合同、发票、付款、使用记录、企业资格。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">券不是现金；没有消费需求不要为了80%补贴先花100%；同一发票不重复报。</li></ul><p><a class="entry" href="https://www.lingang.gov.cn/erroritem/2026-03-26/33C15782-22F4-7C16-B767-365C6D4EC692.pdf" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.lingang.gov.cn/erroritem/2026-03-26/33C15782-22F4-7C16-B767-365C6D4EC692.pdf" target="_blank" rel="noopener" lang="zh-CN">沪自贸临管委〔2026〕19号 临港超级个体措施</a> · <a href="https://www.shanghai.gov.cn/tszczq-cxcyqj4/20260311/c0b5a543e9254c6abef440950e14968f.html" target="_blank" rel="noopener" lang="zh-CN">徐汇超级创业者社区扶持办法</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-R01">My progress</label><select id="status-R01" data-status="R01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="R02" data-region="全国" data-kind="订单·非补贴" data-priority="P1"><summary><div class="meta"><span>R02</span><span>National</span><span>Procurement</span><span>P1</span></div><h3>Public procurement and AI services</h3><div class="amount">Based on awarded contracts and accepted deliveries</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">常态查询；每个采购公告独立截止。</p><h3>Eligibility</h3><ul><li lang="zh-CN">按采购公告的主体资质、信用、技术、财务及交付要求；实际有能力。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">中国政府采购网检索“智能体”“知识库”“AI培训”“软件开发”；过滤预算、区域、截止日。</li><li lang="zh-CN">下载采购文件核查供应商条件、是否接受小微企业、交付周期与付款账期。</li><li lang="zh-CN">准备真实资质与方案；达不到独立投标要求可合法作为具备能力的分包/合作方（须符合招标约定）。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">营业执照、资格证明、项目方案、报价、案例、交付与验收记录。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">这是经营收入，不是补贴；不围标、串标，不承诺超能力交付。</li></ul><p><a class="entry" href="https://www.ccgp.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://www.ccgp.gov.cn/" target="_blank" rel="noopener" lang="zh-CN">中国政府采购网</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-R02">My progress</label><select id="status-R02" data-status="R02"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><details class="policy" id="M01" data-region="上海" data-kind="入口·待发现" data-priority="P0"><summary><div class="meta"><span>M01</span><span>Shanghai</span><span>Search portal</span><span>P0</span></div><h3>Shanghai automatic disbursement check</h3><div class="amount">Confirm through official accounts and the issuing authority</div><div class="sub">View requirements and steps in the original Chinese</div></summary><div class="details"><button class="copy-policy secondary" data-copy-link>Copy policy link</button><h3>Application window</h3><p lang="zh-CN">每周检查；不同政策分别有时间窗口。</p><h3>Eligibility</h3><ul><li lang="zh-CN">真实注册主体，通过企业法人身份授权登录。</li></ul><h3>How to apply</h3><ol><li lang="zh-CN">分别用公司、个体户账号登录上海一网通办，查企业专属网页、政策兑现、惠企服务、免申即享或待办（界面名称可能变化）。</li><li lang="zh-CN">从账户匹配结果提取事项名、主管部门、截止日、资格、支付方式。</li><li lang="zh-CN">给真实注册区（例如静安）园区和区政府政策窗口咨询“新设企业/AI产业/OPC/就业补贴”，记录答复与文件号。</li><li lang="zh-CN">只对确有资格的事项提交；保存受理回执、公示与到账。</li></ol><h3>Documents</h3><ul><li lang="zh-CN">法人授权、电子营业执照、主体信息；公开库不要保存证件。</li></ul><h3>Restrictions</h3><ul><li lang="zh-CN">没登录无法确认存在待领取现金；不信第三方承诺“内部返税”或付费包过。</li></ul><p><a class="entry" href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener">Official guide ↗</a></p><p class="source">Official sources ·<a href="https://zwdt.sh.gov.cn/" target="_blank" rel="noopener" lang="zh-CN">上海一网通办</a> · <a href="https://www.jingan.gov.cn/" target="_blank" rel="noopener" lang="zh-CN">静安区政府</a> · <a href="https://www.shanghai.gov.cn/gwk/search/content/56d5e41453e14e8e9859b7ce44edecb0" target="_blank" rel="noopener" lang="zh-CN">沪经信企〔2026〕607号 OPC社区通知（申报对象是社区运营方）</a><br>Checked on 27 Nov 2026</p></div><div class="status details"><label for="status-M01">My progress</label><select id="status-M01" data-status="M01"><option value="待核验">To verify</option><option value="条件不足">Ineligible</option><option value="待窗口">Waiting for applications</option><option value="准备材料">Gathering documents</option><option value="已提交">Submitted</option><option value="已通过">Approved</option><option value="已到账">Received</option><option value="不适用">Not applicable</option></select></div></details><div class="empty" id="empty" hidden>No matches. Reset your filters or try another keyword.<button id="clear-empty" type="button" class="secondary">Reset all</button></div></div></div></section><section class="notice"><b>Verify eligibility first</b><p>Residence and place of business can differ. Check licensing, location and duplicate-claim rules with the issuing office. An entry in this independent guide does not guarantee funding.</p></section><section><h2>Where to start</h2><div class="quick"><article><h3>Individuals</h3><p>Review family benefits, training and previous claims.</p><a href="#F01" data-jump="F01">Childcare</a> · <a href="#P01" data-jump="P01">Training</a></article><article><h3>Businesses</h3><p>Check business registration, insurance and previous claims.</p><a href="#M01" data-jump="M01">Check pending benefits</a> · <a href="#E01" data-jump="E01">Social insurance</a></article><article><h3>AI &amp; open source</h3><p>Bring product, technical and customer evidence to the local office for review.</p><a href="#E04" data-jump="E04">Xuhui funding</a> · <a href="#E05" data-jump="E05">Lingang awards</a></article><article><h3>Beijing &amp; national benefits</h3><p>Check local competitions, registration and tax deductions.</p><a href="#B01" data-jump="B01">Beijing startups</a> · <a href="#T01" data-jump="T01">Sole traders</a></article></div></section><section class="panel" id="netcalc"><h2>Estimate your net benefit</h2><p class="sub">Use your own estimates for unapproved items. Published caps are not payouts.</p><div class="calc"><label>Actual or assumed payment (¥)<input type="number" min="0" step="1" value="0" id="money"></label><label>Tax saved (¥)<input type="number" min="0" step="1" value="0" id="tax"></label><label>Other savings (¥)<input type="number" min="0" step="1" value="0" id="save"></label><label>Additional costs (¥)<input type="number" min="0" step="1" value="0" id="cost"></label><label>Time cost (¥)<input type="number" min="0" step="1" value="0" id="time"></label><label>Relocation, delivery and tax (¥)<input type="number" min="0" step="1" value="0" id="other"></label></div><div class="result" id="net" aria-live="polite">Net benefit ¥0</div><div id="net-bridge"></div></section><section><h2>Downloads</h2><p><a href="../data/policies.json">Open data ↗</a> · <a href="https://github.com/AIPMAndy">Andy ↗</a></p><div class="quick"><article><a id="print-guide" href="#print-guide" data-print-guide="true">Print or save as PDF</a><p>Keep a copy to read offline.</p></article><article><a href="../README.md">Markdown source</a><p>Full guide with source links.</p></article><article><a href="../templates/ledger.csv" download>Progress tracker CSV</a><p>Track submissions, approvals, payments and net benefit.</p></article><article><a href="../templates/contact.md">Enquiry template</a> · <a href="../templates/project-evidence.md">AI project evidence template</a><p>Contact the relevant office directly with your own records.</p></article></div></section><section class="foot" id="brand-contact" aria-label="About and contact"><strong>FreeGrant · Andy · Xingjue Technology</strong><div class="brand-links"><span>WeChat <code id="wechat-id">AIPMAndy</code></span><button type="button" id="copy-wechat" class="secondary">Copy WeChat ID</button><a href="https://x.com/AIPMAndy">X @AIPMAndy</a><a href="https://metaver.vip/">Andy’s website</a><a href="https://github.com/AIPMAndy/FreeGrant">GitHub</a><a href="https://www.a6no1.cn/">Company website</a><a href="https://metaver.vip/services">Services</a></div><p id="wechat-status" role="status" aria-live="polite"></p><p>Free independent guide. Always confirm eligibility through official channels.</p>Content CC BY 4.0 · Code MIT. Government documents retain their original terms. Data checked on 27 Nov 2026. Confirm current dates and payments with the issuing office.</section><article id="field-note" aria-labelledby="field-question">
+<h2 id="field-question">Would a ¥1,000 grant cover my costs?</h2>
+<p>Assume ¥1,000 in cash, ¥100 in savings, ¥1,450 in new expenses and zero for the other fields. The net benefit is −¥350, a ¥350 shortfall. This estimate confirms neither approval nor payment.</p>
+<details><summary>Steps and limits</summary><p>Enter the three amounts and set the other three fields to 0. Add cash, tax savings and cost savings, then subtract expenses, time and other costs.</p><p>A value is blank, negative or out of range. Enter 0 for unused amounts and finite nonnegative numbers for the rest.</p><p>Policy records are dated 2026-11-27. Recheck current official rules in Chinese and recalculate using receipts.</p></details>
+<div class="note-links"><a href="#netcalc">Estimate net benefit</a> <a href="../data/policies.json">Policy data and source links (Chinese)</a> <a href="#F01">Policy F01</a> <a href="../agent.json">Task example (JSON)</a> <a href="../llms.txt">AI guide</a> <a class="note-language" href="../" hreflang="zh-CN" lang="zh-CN" translate="no">中文</a></div>
+</article>
+</main><script>
+const q=id=>document.getElementById(id), cards=[...document.querySelectorAll('.policy')];
+let activeGroup='';
+const {pick:T}=siteUI;
+const originalText=cards.map(c=>c.textContent.toLowerCase());
+function setGroup(value){
+ activeGroup=value;
+ document.querySelectorAll('[data-group]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.group===value));
+ filter();
+}
+document.querySelectorAll('[data-group]').forEach(b=>b.onclick=()=>setGroup(b.dataset.group));
+cards.forEach(c=>{
+ c.querySelector('.copy-policy').onclick=e=>{
+  const link=new URL(location.href);
+  link.hash=c.id;link.search='';
+  siteUI.copyLink(e.currentTarget,link);
+ };
+ c.querySelectorAll('.details li,.details>p:not(.source),.source a').forEach(n=>n.lang='zh-CN');
+ c.querySelectorAll('.source').forEach(group=>{
+  for(const node of group.childNodes){
+   if(node.nodeType===Node.TEXT_NODE&&node.data.trim()==='·')node.data='';
+  }
+ });
+ const progress=c.querySelector('select[data-status]');
+ const badge=document.createElement('span');
+ badge.className='review-state';
+ c.querySelector('summary').append(badge);
+ function showProgress(){
+  badge.textContent=progress.selectedIndex>0?progress.value:'';
+  siteUI.localize(badge);
+ }
+ progress.addEventListener('change',showProgress);
+ showProgress();
+});
+function openPolicy(){
+ const c=cards.find(el=>location.hash==='#'+el.id);
+ if(!c)return;
+ q('reset').click(); c.open=true;
+ requestAnimationFrame(()=>{c.scrollIntoView();c.querySelector('summary').focus({preventScroll:true})});
+}
+addEventListener('hashchange',openPolicy);
+addEventListener('DOMContentLoaded',()=>{filter();openPolicy()});
+addEventListener('site-language',()=>{filter();calc()});
+function filter(){const text=q('query').value.trim().toLowerCase(),r=q('region').value,k=q('kind').value,p=q('priority').value;let n=0;cards.forEach((c,i)=>{const visible=(!activeGroup||activeGroup.split(" ").includes(c.id))&&(!text||originalText[i].includes(text)||c.textContent.toLowerCase().includes(text))&&(!r||c.dataset.region.includes(r))&&(!k||c.dataset.kind.includes(k))&&(!p||c.dataset.priority===p);c.hidden=!visible;if(visible)n++;});q('count').textContent=T(`显示 ${n} / ${cards.length} 条`,`${n} of ${cards.length} entries`);q('empty').hidden=n!==0;syncExpand();}
+function syncExpand(){
+ const visible=cards.filter(c=>!c.hidden);
+ const expand=q('expand');
+ expand.disabled=!visible.length;
+ expand.textContent=visible.length&&visible.every(c=>c.open)?T('收起可见卡片','Collapse results'):T('展开可见卡片','Expand results');
+}
+cards.forEach(c=>c.addEventListener('toggle',syncExpand));
+q('clear-empty').onclick=()=>{q('reset').click();q('query').focus()};
+['query','region','kind','priority'].forEach(id=>q(id).addEventListener(id==='query'?'input':'change',filter));
+q('reset').addEventListener('click',()=>{['query','region','kind','priority'].forEach(id=>q(id).value='');setGroup('');});
+q('expand').addEventListener('click',()=>{const visible=cards.filter(c=>!c.hidden),open=visible.some(c=>!c.open);visible.forEach(c=>c.open=open);syncExpand();});
+document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{q('reset').click();q(a.dataset.jump).open=true;}));
+const quote=v=>'"'+String(v).replaceAll('"','""')+'"';
+q('export').addEventListener('click',()=>{const lines=[T(['政策ID','政策名称','我的进度','已核对适用条件','已核对申请窗口','已核对材料与渠道'],['ID','Policy','Progress','Eligibility checked','Dates checked','Documents and channels checked']),...cards.map(c=>[c.id,c.querySelector('summary h3').textContent,c.querySelector('[data-status]').selectedOptions[0].textContent,...Array.from(c.querySelectorAll('.verify-set input'),box=>box.checked?T('是','Yes'):T('否','No'))])];const blob=new Blob(['﻿'+lines.map(row=>row.map(quote).join(',')).join('\n')],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='FreeGrant-progress.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);});
+// Session-only checks. A status of "verified" is never inferred from the checklist.
+const checks=[
+ ['已向主管部门核对适用条件','Confirmed eligibility with the agency'],
+ ['已确认本期申请窗口','Checked this round’s dates'],
+ ['已核对材料和受理渠道','Checked documents and filing channels']
+];
+cards.forEach(card=>{
+ const section=document.createElement('div');
+ section.className='verify-set';
+ const header=document.createElement('strong'), count=document.createElement('output');
+ section.append(header,count);
+ const rows=checks.map(()=>{
+  const label=document.createElement('label'), input=document.createElement('input'), text=document.createElement('span');
+  input.type='checkbox';label.append(input,text);section.append(label);return {text,input};
+ });
+ const next=document.createElement('a');
+ next.href='#netcalc';
+ section.append(next);card.querySelector('.status').before(section);
+ function refresh(){
+  const total=rows.filter(row=>row.input.checked).length;
+  header.textContent=T('申报前核对','Before you file');
+  count.textContent=total+' / 3';
+  rows.forEach(({text},i)=>text.textContent=T(...checks[i]));
+  next.textContent=T('核算申请成本 ↓','Check filing costs ↓');
+ }
+ section.onchange=()=>{refresh();if(rows.some(row=>row.input.checked))resultPath.mark('activated');};
+ card.querySelector('[data-status]').addEventListener('change',()=>resultPath.mark('activated'));
+ addEventListener('site-language',refresh);refresh();
+});
+function checkNet(values){
+ const bridge=q('net-bridge');
+ bridge.replaceChildren();
+ const invalid=ids.find((k,i)=>!q(k).value.trim()||!Number.isFinite(values[i])||values[i]<0);
+ for(const k of ids){q(k).removeAttribute('aria-invalid');q(k).removeAttribute('aria-describedby');}
+ if(invalid){
+  q(invalid).setAttribute('aria-invalid','true');q(invalid).setAttribute('aria-describedby','net');
+  q('net').textContent=T('请把空白项填为 0，并检查负数。','Use 0 for blank amounts and remove negative values.');
+  return false;
+ }
+ const [money,tax,save,cost,time,other]=values;
+ const floor=Math.max(0,cost+time+other-tax-save);
+ if(!Number.isFinite(floor)||!Number.isFinite(money+tax+save)){
+  q('net').textContent=T('数值过大，请检查金额。','Check the amounts. Values are too large.');return false;
+ }
+ const fmt=x=>x.toLocaleString('zh-CN',{style:'currency',currency:'CNY'});
+ const label=document.createElement('p');
+ label.textContent=floor>money ?
+  T('扣除节约后，现金补贴还差 '+fmt(floor-money)+' 才能覆盖成本。','After savings, you need another '+fmt(floor-money)+' in cash to cover costs.') :
+  T('抵扣节约后的保本现金额为 '+fmt(floor)+'。请用实际到账金额核算。','Cash needed to break even after savings is '+fmt(floor)+'. Use actual receipts.');
+ const ask=document.createElement('button');
+ ask.type='button';ask.dataset.ask='';ask.textContent=T('咨询副业成本规划','Discuss project costs')+' ↗';
+ bridge.append(label,ask);
+ return true;
+}
+q('netcalc').addEventListener('input',()=>{if(!q('netcalc').querySelector('[aria-invalid]'))resultPath.mark('activated');});
+
+const ids=['money','tax','save','cost','time','other'];function calc(){const val=ids.map(id=>Number(q(id).value));if(!checkNet(val))return;q('net').textContent=T('净收益 ','Net benefit ')+(val[0]+val[1]+val[2]-val[3]-val[4]-val[5]).toLocaleString('zh-CN',{style:'currency',currency:'CNY'});}ids.forEach(id=>q(id).addEventListener('input',calc));filter();calc();
+document.querySelectorAll('[data-print-guide]').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();const old=cards.map(c=>({el:c,hidden:c.hidden,open:c.open}));old.forEach(({el})=>{el.hidden=false;el.open=true;});const restore=()=>{old.forEach(({el,hidden,open})=>{el.hidden=hidden;el.open=open;});window.removeEventListener('afterprint',restore);};window.addEventListener('afterprint',restore);window.print();}));
+</script><script>(()=>{const b=document.getElementById('copy-wechat'),s=document.getElementById('wechat-status');b.addEventListener('click',async()=>{b.disabled=true;s.textContent='';try{if(!navigator.clipboard?.writeText)throw Error('unavailable');await navigator.clipboard.writeText('AIPMAndy');s.textContent='已复制微信号 AIPMAndy'}catch{s.textContent='请手动选中并复制微信号 AIPMAndy'}finally{b.disabled=false}})})();</script></body></html>

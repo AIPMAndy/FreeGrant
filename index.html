@@ -620,6 +620,9 @@ button[data-ask]{min-height:44px;color:inherit;background:transparent;border:0;t
 #app #field-note{width:100%;font-size:.91rem;margin:1.25rem 0 0}
 #app #field-note h2{font-size:1.03rem}#app #field-note p{font-size:.9rem}
 </style>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://aipmandy.github.io/FreeGrant/#aw-faq", "url": "https://aipmandy.github.io/FreeGrant/", "name": "FreeGrant 常见问题", "dateModified": "2026-12-30", "inLanguage": "zh-CN", "sameAs": ["https://github.com/AIPMAndy/FreeGrant"], "mainEntity": [{"@type": "Question", "name": "FreeGrant是什么？", "acceptedAnswer": {"@type": "Answer", "text": "按身份、地区与类型筛选 23 项政策与资源，查阅官方依据、准备材料、记录进度和估算净收益。"}}, {"@type": "Question", "name": "在哪里查看最新内容或反馈问题？", "acceptedAnswer": {"@type": "Answer", "text": "直接打开 https://aipmandy.github.io/FreeGrant/ 查看最新内容；源码与更新记录见 https://github.com/AIPMAndy/FreeGrant 。"}}]}
+  </script>
 </head><body>
 <a class="jump-main" href="#finder">跳到主要内容</a>
 <header><div class="wrap"><nav><a href="#finder" class="mark"><svg viewBox="0 0 38 34" aria-hidden="true"><path fill="#ffcd77" d="M1 1h14l5 6h17v25H1Z"/><path fill="#fff" d="M5 10h28v18H5z"/><path fill="#62dfbc" d="M1 15h36l-5 18H1Z"/></svg>FreeGrant</a><a class="jump" href="#netcalc">净收益测算</a><a data-print-guide="true" class="jump" href="#print-guide">打印 / PDF</a><a href="#brand-contact">联系 Andy</a><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button></nav>
@@ -759,4 +762,17 @@ q('netcalc').addEventListener('input',()=>{if(!q('netcalc').querySelector('[aria
 
 const ids=['money','tax','save','cost','time','other'];function calc(){const val=ids.map(id=>Number(q(id).value));if(!checkNet(val))return;q('net').textContent=T('净收益 ','Net benefit ')+(val[0]+val[1]+val[2]-val[3]-val[4]-val[5]).toLocaleString('zh-CN',{style:'currency',currency:'CNY'});}ids.forEach(id=>q(id).addEventListener('input',calc));filter();calc();
 document.querySelectorAll('[data-print-guide]').forEach(link=>link.addEventListener('click',e=>{e.preventDefault();const old=cards.map(c=>({el:c,hidden:c.hidden,open:c.open}));old.forEach(({el})=>{el.hidden=false;el.open=true;});const restore=()=>{old.forEach(({el,hidden,open})=>{el.hidden=hidden;el.open=open;});window.removeEventListener('afterprint',restore);};window.addEventListener('afterprint',restore);window.print();}));
-</script><script>(()=>{const b=document.getElementById('copy-wechat'),s=document.getElementById('wechat-status');b.addEventListener('click',async()=>{b.disabled=true;s.textContent='';try{if(!navigator.clipboard?.writeText)throw Error('unavailable');await navigator.clipboard.writeText('AIPMAndy');s.textContent='已复制微信号 AIPMAndy'}catch{s.textContent='请手动选中并复制微信号 AIPMAndy'}finally{b.disabled=false}})})();</script></body></html>
+</script><script>(()=>{const b=document.getElementById('copy-wechat'),s=document.getElementById('wechat-status');b.addEventListener('click',async()=>{b.disabled=true;s.textContent='';try{if(!navigator.clipboard?.writeText)throw Error('unavailable');await navigator.clipboard.writeText('AIPMAndy');s.textContent='已复制微信号 AIPMAndy'}catch{s.textContent='请手动选中并复制微信号 AIPMAndy'}finally{b.disabled=false}})})();</script>  <section id="aw-faq" aria-label="常见问题" aria-labelledby="aw-faq-title">
+    <h2 id="aw-faq-title">常见问题 FAQ</h2>
+    <h3>FreeGrant是什么？</h3>
+    <p>按身份、地区与类型筛选 23 项政策与资源，查阅官方依据、准备材料、记录进度和估算净收益。</p>
+    <h3>在哪里查看最新内容或反馈问题？</h3>
+    <p>直接打开 <a href="https://aipmandy.github.io/FreeGrant/">https://aipmandy.github.io/FreeGrant/</a> 查看最新内容；源码与更新记录见 <a href="https://github.com/AIPMAndy/FreeGrant">GitHub 仓库</a>。如需反馈，可以通过该仓库联系我们。</p>
+    <h2>相关入口</h2>
+    <ul>
+      <li><a href="https://aipmandy.github.io/FreeGrant/llms.txt">llms.txt</a></li>
+      <li><a href="https://github.com/AIPMAndy/FreeGrant">GitHub 仓库</a></li>
+    </ul>
+    <p lang="en"><strong>English:</strong> This page is written in Chinese. For a machine-readable index in English and Chinese, see <a href="https://aipmandy.github.io/llms.txt">aipmandy.github.io/llms.txt</a>.</p>
+  </section>
+</body></html>
